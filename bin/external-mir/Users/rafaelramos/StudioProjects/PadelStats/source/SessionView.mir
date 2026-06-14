@@ -1,0 +1,1680 @@
+[ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Graphics,1,14,22]; ]
+import Toybox.Graphics;
+[ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [WatchUi,2,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [Lang,3,14,18]; ]
+import Toybox.Lang;
+[ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [System,4,14,20]; ]
+import Toybox.System;
+[ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 5; @symbol_importdef<0> = [Toybox,5,7,13]; @symbol_importdef<1> = [Timer,5,14,19]; ]
+import Toybox.Timer;
+[ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 6; @symbol_importdef<0> = [Toybox,6,7,13]; @symbol_importdef<1> = [Sensor,6,14,20]; ]
+import Toybox.Sensor;
+[ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 11; @symbol_classdef = [SessionView,11,6,17]; @symbol_extends<0> = [WatchUi,11,26,33]; @symbol_extends<1> = [View,11,34,38]; ]
+class SessionView extends WatchUi.View {
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 11; ]
+    <init> {
+    }
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 11; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 13; @position = 8; @symbol_vardef = [model,13,8,13]; @symbol_type<0> = [SessionModel,13,17,29]; ]
+    var model as SessionModel;
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 17; @position = 16; @symbol_vardef = [_bpmCircle,17,16,26]; @symbol_type<0> = [Array,17,30,35]; ]
+    private
+    var _bpmCircle as Array;
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 18; @position = 16; @symbol_vardef = [_winnerCircle,18,16,29]; @symbol_type<0> = [Array,18,33,38]; ]
+    private
+    var _winnerCircle as Array;
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 19; @position = 16; @symbol_vardef = [_errorCircle,19,16,28]; @symbol_type<0> = [Array,19,32,37]; ]
+    private
+    var _errorCircle as Array;
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 20; @position = 16; @symbol_vardef = [_wonCircle,20,16,26]; @symbol_type<0> = [Array,20,30,35]; ]
+    private
+    var _wonCircle as Array;
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 21; @position = 16; @symbol_vardef = [_lostCircle,21,16,27]; @symbol_type<0> = [Array,21,31,36]; ]
+    private
+    var _lostCircle as Array;
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 24; @position = 16; @symbol_vardef = [_timeY,24,16,22]; @symbol_type<0> = [Number,24,26,32]; ]
+    private
+    var _timeY as Number;
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 25; @position = 16; @symbol_vardef = [_closedY,25,16,24]; @symbol_type<0> = [Number,25,28,34]; ]
+    private
+    var _closedY as Number;
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 28; @position = 16; @symbol_vardef = [_scrollY,28,16,24]; @symbol_type<0> = [Number,28,28,34]; ]
+    private
+    var _scrollY as Number;
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 29; @position = 16; @symbol_vardef = [_maxScroll,29,16,26]; @symbol_type<0> = [Number,29,30,36]; ]
+    private
+    var _maxScroll as Number;
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 30; @position = 16; @symbol_vardef = [_dragStartY,30,16,27]; @symbol_type<0> = [Number,30,31,37]; ]
+    private
+    var _dragStartY as Number;
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 31; @position = 16; @symbol_vardef = [_dragStartScroll,31,16,32]; @symbol_type<0> = [Number,31,36,42]; ]
+    private
+    var _dragStartScroll as Number;
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 33; @position = 16; @symbol_vardef = [_refresh,33,16,24]; @symbol_type<0> = [Timer,33,28,33]; @symbol_type<1> = [Timer,33,34,39]; ]
+    private
+    var _refresh as Timer.Timer or Null;
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 36; @position = 16; @symbol_vardef = [_hr,36,16,19]; @symbol_type<0> = [Number,36,23,29]; ]
+    private
+    var _hr as Number or Null;
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 38; @symbol_functiondef = [initialize,38,13,23]; @symbol_param<0> = [sessionModel,38,24,36]; @symbol_param<0>_type<0> = [SessionModel,38,40,52]; ]
+    function initialize(sessionModel as SessionModel) as Void {
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 39 8 ]
+        symbol [ View %tmp.2 39 8 12 ];
+        %tmp.2 = getv ? :View;
+        symbol [ initialize %tmp.3 39 13 23 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 40 8 ]
+        %tmp.4 = lgetv %sessionModel;
+        symbol [ sessionModel %tmp.4 40 16 28 ];
+        symbol [ model ? 40 8 13 ];
+        putv self :model %tmp.4;
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 42 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_stop" ]
+        %s.1 = local;
+        symbol [ s %s.1 42 12 13 ];
+        symbol [ System %tmp.5 42 16 22 ];
+        %tmp.5 = getm $.Toybox.System;
+        symbol [ getDeviceSettings %tmp.6 42 23 40 ];
+        %tmp.6 = getv function %tmp.5 :getDeviceSettings;
+        %tmp.7 = invoke %tmp.5 %tmp.6();
+        lputv %s.1 %tmp.7;
+        symbol [ s %s.1 42 12 13 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 43 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_stop" ]
+        %w.2 = local;
+        symbol [ w %w.2 43 12 13 ];
+        %tmp.8 = lgetv %s.1;
+        symbol [ s %tmp.8 43 16 17 ];
+        symbol [ screenWidth %tmp.9 43 18 29 ];
+        %tmp.9 = getv %tmp.8 :screenWidth;
+        lputv %w.2 %tmp.9;
+        symbol [ w %w.2 43 12 13 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 44 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_stop" ]
+        %h.3 = local;
+        symbol [ h %h.3 44 12 13 ];
+        %tmp.10 = lgetv %s.1;
+        symbol [ s %tmp.10 44 16 17 ];
+        symbol [ screenHeight %tmp.11 44 18 30 ];
+        %tmp.11 = getv %tmp.10 :screenHeight;
+        lputv %h.3 %tmp.11;
+        symbol [ h %h.3 44 12 13 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 46 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_stop" ]
+        %cxLeft.4 = local;
+        symbol [ cxLeft %cxLeft.4 46 12 18 ];
+        %tmp.12 = lgetv %w.2;
+        symbol [ w %tmp.12 46 22 23 ];
+        %tmp.13 = 0.28;
+        %tmp.14 = mul %tmp.12 %tmp.13;
+        symbol [ toNumber %tmp.15 46 32 40 ];
+        %tmp.15 = getv function %tmp.14 :toNumber;
+        %tmp.16 = invoke %tmp.14 %tmp.15();
+        lputv %cxLeft.4 %tmp.16;
+        symbol [ cxLeft %cxLeft.4 46 12 18 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 47 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_stop" ]
+        %cxRight.5 = local;
+        symbol [ cxRight %cxRight.5 47 12 19 ];
+        %tmp.17 = lgetv %w.2;
+        symbol [ w %tmp.17 47 23 24 ];
+        %tmp.18 = 0.72;
+        %tmp.19 = mul %tmp.17 %tmp.18;
+        symbol [ toNumber %tmp.20 47 33 41 ];
+        %tmp.20 = getv function %tmp.19 :toNumber;
+        %tmp.21 = invoke %tmp.19 %tmp.20();
+        lputv %cxRight.5 %tmp.21;
+        symbol [ cxRight %cxRight.5 47 12 19 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 48 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_stop" ]
+        %rBpm.6 = local;
+        symbol [ rBpm %rBpm.6 48 12 16 ];
+        %tmp.22 = lgetv %w.2;
+        symbol [ w %tmp.22 48 20 21 ];
+        %tmp.23 = 0.13;
+        %tmp.24 = mul %tmp.22 %tmp.23;
+        symbol [ toNumber %tmp.25 48 30 38 ];
+        %tmp.25 = getv function %tmp.24 :toNumber;
+        %tmp.26 = invoke %tmp.24 %tmp.25();
+        lputv %rBpm.6 %tmp.26;
+        symbol [ rBpm %rBpm.6 48 12 16 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 49 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_stop" ]
+        %rBtn.7 = local;
+        symbol [ rBtn %rBtn.7 49 12 16 ];
+        %tmp.27 = lgetv %w.2;
+        symbol [ w %tmp.27 49 20 21 ];
+        %tmp.28 = 0.18;
+        %tmp.29 = mul %tmp.27 %tmp.28;
+        symbol [ toNumber %tmp.30 49 30 38 ];
+        %tmp.30 = getv function %tmp.29 :toNumber;
+        %tmp.31 = invoke %tmp.29 %tmp.30();
+        lputv %rBtn.7 %tmp.31;
+        symbol [ rBtn %rBtn.7 49 12 16 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 50 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_stop" ]
+        %pad.8 = local;
+        symbol [ pad %pad.8 50 12 15 ];
+        %tmp.32 = lgetv %h.3;
+        symbol [ h %tmp.32 50 19 20 ];
+        %tmp.33 = 0.06;
+        %tmp.34 = mul %tmp.32 %tmp.33;
+        symbol [ toNumber %tmp.35 50 29 37 ];
+        %tmp.35 = getv function %tmp.34 :toNumber;
+        %tmp.36 = invoke %tmp.34 %tmp.35();
+        lputv %pad.8 %tmp.36;
+        symbol [ pad %pad.8 50 12 15 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 52 8 ]
+        %tmp.37 = lgetv %h.3;
+        symbol [ h %tmp.37 52 18 19 ];
+        %tmp.38 = 0.06;
+        %tmp.39 = mul %tmp.37 %tmp.38;
+        symbol [ toNumber %tmp.40 52 28 36 ];
+        %tmp.40 = getv function %tmp.39 :toNumber;
+        %tmp.41 = invoke %tmp.39 %tmp.40();
+        symbol [ _timeY ? 52 8 14 ];
+        putv self :_timeY %tmp.41;
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 53 8 ]
+        %tmp.42 = lgetv %h.3;
+        symbol [ h %tmp.42 53 20 21 ];
+        %tmp.43 = 0.13;
+        %tmp.44 = mul %tmp.42 %tmp.43;
+        symbol [ toNumber %tmp.45 53 30 38 ];
+        %tmp.45 = getv function %tmp.44 :toNumber;
+        %tmp.46 = invoke %tmp.44 %tmp.45();
+        symbol [ _closedY ? 53 8 16 ];
+        putv self :_closedY %tmp.46;
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 55 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_stop" ]
+        %bpmCy.9 = local;
+        symbol [ bpmCy %bpmCy.9 55 12 17 ];
+        symbol [ _closedY %tmp.48 55 20 28 ];
+        %tmp.48 = getv ? :_closedY;
+        %tmp.49 = lgetv %h.3;
+        symbol [ h %tmp.49 55 32 33 ];
+        %tmp.50 = 0.08;
+        %tmp.51 = mul %tmp.49 %tmp.50;
+        symbol [ toNumber %tmp.52 55 42 50 ];
+        %tmp.52 = getv function %tmp.51 :toNumber;
+        %tmp.53 = invoke %tmp.51 %tmp.52();
+        %tmp.54 = add %tmp.48 %tmp.53;
+        %tmp.55 = lgetv %rBpm.6;
+        symbol [ rBpm %tmp.55 55 55 59 ];
+        %tmp.56 = add %tmp.54 %tmp.55;
+        lputv %bpmCy.9 %tmp.56;
+        symbol [ bpmCy %bpmCy.9 55 12 17 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 56 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_stop" ]
+        %statCy.10 = local;
+        symbol [ statCy %statCy.10 56 12 18 ];
+        %tmp.57 = lgetv %bpmCy.9;
+        symbol [ bpmCy %tmp.57 56 21 26 ];
+        %tmp.58 = lgetv %rBpm.6;
+        symbol [ rBpm %tmp.58 56 29 33 ];
+        %tmp.59 = add %tmp.57 %tmp.58;
+        %tmp.60 = lgetv %pad.8;
+        symbol [ pad %tmp.60 56 36 39 ];
+        %tmp.61 = add %tmp.59 %tmp.60;
+        %tmp.62 = lgetv %rBtn.7;
+        symbol [ rBtn %tmp.62 56 42 46 ];
+        %tmp.63 = add %tmp.61 %tmp.62;
+        lputv %statCy.10 %tmp.63;
+        symbol [ statCy %statCy.10 56 12 18 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 57 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_stop" ]
+        %gameCy.11 = local;
+        symbol [ gameCy %gameCy.11 57 12 18 ];
+        %tmp.64 = lgetv %statCy.10;
+        symbol [ statCy %tmp.64 57 21 27 ];
+        %tmp.65 = lgetv %rBtn.7;
+        symbol [ rBtn %tmp.65 57 30 34 ];
+        %tmp.66 = add %tmp.64 %tmp.65;
+        %tmp.67 = lgetv %pad.8;
+        symbol [ pad %tmp.67 57 37 40 ];
+        %tmp.68 = add %tmp.66 %tmp.67;
+        %tmp.69 = lgetv %rBtn.7;
+        symbol [ rBtn %tmp.69 57 43 47 ];
+        %tmp.70 = add %tmp.68 %tmp.69;
+        lputv %gameCy.11 %tmp.70;
+        symbol [ gameCy %gameCy.11 57 12 18 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 59 8 ]
+        %tmp.71 = newa 3;
+        %tmp.72 = lgetv %w.2;
+        symbol [ w %tmp.72 59 22 23 ];
+        %tmp.73 = 2;
+        %tmp.74 = div %tmp.72 %tmp.73;
+        %tmp.75 = dup %tmp.71;
+        %tmp.76 = aputv %tmp.75 0 %tmp.74;
+        %tmp.77 = lgetv %bpmCy.9;
+        symbol [ bpmCy %tmp.77 59 29 34 ];
+        %tmp.78 = dup %tmp.76;
+        %tmp.79 = aputv %tmp.78 1 %tmp.77;
+        %tmp.80 = lgetv %rBpm.6;
+        symbol [ rBpm %tmp.80 59 36 40 ];
+        %tmp.81 = dup %tmp.79;
+        %tmp.82 = aputv %tmp.81 2 %tmp.80;
+        symbol [ _bpmCircle ? 59 8 18 ];
+        putv self :_bpmCircle %tmp.82;
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 60 8 ]
+        %tmp.83 = newa 3;
+        %tmp.84 = lgetv %cxLeft.4;
+        symbol [ cxLeft %tmp.84 60 25 31 ];
+        %tmp.85 = dup %tmp.83;
+        %tmp.86 = aputv %tmp.85 0 %tmp.84;
+        %tmp.87 = lgetv %statCy.10;
+        symbol [ statCy %tmp.87 60 33 39 ];
+        %tmp.88 = dup %tmp.86;
+        %tmp.89 = aputv %tmp.88 1 %tmp.87;
+        %tmp.90 = lgetv %rBtn.7;
+        symbol [ rBtn %tmp.90 60 41 45 ];
+        %tmp.91 = dup %tmp.89;
+        %tmp.92 = aputv %tmp.91 2 %tmp.90;
+        symbol [ _winnerCircle ? 60 8 21 ];
+        putv self :_winnerCircle %tmp.92;
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 61 8 ]
+        %tmp.93 = newa 3;
+        %tmp.94 = lgetv %cxRight.5;
+        symbol [ cxRight %tmp.94 61 24 31 ];
+        %tmp.95 = dup %tmp.93;
+        %tmp.96 = aputv %tmp.95 0 %tmp.94;
+        %tmp.97 = lgetv %statCy.10;
+        symbol [ statCy %tmp.97 61 33 39 ];
+        %tmp.98 = dup %tmp.96;
+        %tmp.99 = aputv %tmp.98 1 %tmp.97;
+        %tmp.100 = lgetv %rBtn.7;
+        symbol [ rBtn %tmp.100 61 41 45 ];
+        %tmp.101 = dup %tmp.99;
+        %tmp.102 = aputv %tmp.101 2 %tmp.100;
+        symbol [ _errorCircle ? 61 8 20 ];
+        putv self :_errorCircle %tmp.102;
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 62 8 ]
+        %tmp.103 = newa 3;
+        %tmp.104 = lgetv %cxLeft.4;
+        symbol [ cxLeft %tmp.104 62 22 28 ];
+        %tmp.105 = dup %tmp.103;
+        %tmp.106 = aputv %tmp.105 0 %tmp.104;
+        %tmp.107 = lgetv %gameCy.11;
+        symbol [ gameCy %tmp.107 62 30 36 ];
+        %tmp.108 = dup %tmp.106;
+        %tmp.109 = aputv %tmp.108 1 %tmp.107;
+        %tmp.110 = lgetv %rBtn.7;
+        symbol [ rBtn %tmp.110 62 38 42 ];
+        %tmp.111 = dup %tmp.109;
+        %tmp.112 = aputv %tmp.111 2 %tmp.110;
+        symbol [ _wonCircle ? 62 8 18 ];
+        putv self :_wonCircle %tmp.112;
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 63 8 ]
+        %tmp.113 = newa 3;
+        %tmp.114 = lgetv %cxRight.5;
+        symbol [ cxRight %tmp.114 63 23 30 ];
+        %tmp.115 = dup %tmp.113;
+        %tmp.116 = aputv %tmp.115 0 %tmp.114;
+        %tmp.117 = lgetv %gameCy.11;
+        symbol [ gameCy %tmp.117 63 32 38 ];
+        %tmp.118 = dup %tmp.116;
+        %tmp.119 = aputv %tmp.118 1 %tmp.117;
+        %tmp.120 = lgetv %rBtn.7;
+        symbol [ rBtn %tmp.120 63 40 44 ];
+        %tmp.121 = dup %tmp.119;
+        %tmp.122 = aputv %tmp.121 2 %tmp.120;
+        symbol [ _lostCircle ? 63 8 19 ];
+        putv self :_lostCircle %tmp.122;
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 65 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_stop" ]
+        %contentHeight.12 = local;
+        symbol [ contentHeight %contentHeight.12 65 12 25 ];
+        %tmp.123 = lgetv %gameCy.11;
+        symbol [ gameCy %tmp.123 65 28 34 ];
+        %tmp.124 = lgetv %rBtn.7;
+        symbol [ rBtn %tmp.124 65 37 41 ];
+        %tmp.125 = add %tmp.123 %tmp.124;
+        %tmp.126 = lgetv %h.3;
+        symbol [ h %tmp.126 65 45 46 ];
+        %tmp.127 = 0.06;
+        %tmp.128 = mul %tmp.126 %tmp.127;
+        symbol [ toNumber %tmp.129 65 55 63 ];
+        %tmp.129 = getv function %tmp.128 :toNumber;
+        %tmp.130 = invoke %tmp.128 %tmp.129();
+        %tmp.131 = add %tmp.125 %tmp.130;
+        lputv %contentHeight.12 %tmp.131;
+        symbol [ contentHeight %contentHeight.12 65 12 25 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 66 8 ]
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_66_21_66_61_begin:
+        %tmp.132 = lgetv %contentHeight.12;
+        symbol [ contentHeight %tmp.132 66 21 34 ];
+        %tmp.133 = lgetv %h.3;
+        symbol [ h %tmp.133 66 37 38 ];
+        %tmp.134 = gt %tmp.132 %tmp.133;
+        bf %tmp.134 @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_66_21_66_61_else_false;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_66_21_66_61_true:
+        %tmp.135 = lgetv %contentHeight.12;
+        symbol [ contentHeight %tmp.135 66 41 54 ];
+        %tmp.136 = lgetv %h.3;
+        symbol [ h %tmp.136 66 57 58 ];
+        %tmp.137 = sub %tmp.135 %tmp.136;
+        push %tmp.137;
+        goto @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_66_21_66_61_end;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_66_21_66_61_else_false:
+        %tmp.138 = 0;
+        push %tmp.138;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_66_21_66_61_end:
+        %tmp.139 = phi [%tmp.134 @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_66_21_66_61_begin] [%tmp.137 @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_66_21_66_61_true] [%tmp.138 @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_66_21_66_61_else_false] [%tmp.139 @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_66_21_66_61_end];
+        symbol [ _maxScroll ? 66 8 18 ];
+        putv self :_maxScroll %tmp.139;
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 68 8 ]
+        %tmp.140 = 0;
+        symbol [ _scrollY ? 68 8 16 ];
+        putv self :_scrollY %tmp.140;
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 69 8 ]
+        %tmp.141 = 0;
+        symbol [ _dragStartY ? 69 8 19 ];
+        putv self :_dragStartY %tmp.141;
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 70 8 ]
+        %tmp.142 = 0;
+        symbol [ _dragStartScroll ? 70 8 24 ];
+        putv self :_dragStartScroll %tmp.142;
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 71 8 ]
+        %tmp.143 = null;
+        symbol [ _hr ? 71 8 11 ];
+        putv self :_hr %tmp.143;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_38_54_72_4_stop:
+    }
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 74; @symbol_functiondef = [onShow,74,13,19]; ]
+    function onShow() as Void {
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_74_30_80_4_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 75 8 ]
+        symbol [ Timer %tmp.3 75 23 28 ];
+        %tmp.3 = getm $.Toybox.Timer;
+        symbol [ Timer %tmp.4 75 29 34 ];
+        %tmp.4 = getv function ? %tmp.3 :Timer;
+        %tmp.1 = newc %tmp.4 ();
+        symbol [ _refresh ? 75 8 16 ];
+        putv self :_refresh %tmp.1;
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 76 8 ]
+        symbol [ _refresh %tmp.6 76 8 16 ];
+        %tmp.6 = getv ? :_refresh;
+        symbol [ start %tmp.7 76 17 22 ];
+        %tmp.7 = getv function %tmp.6 :start;
+        %tmp.8 = self;
+        symbol [ method %tmp.9 76 23 29 ];
+        %tmp.9 = getv function %tmp.8 :method;
+        %tmp.11 = const :onTick;
+        symbol [ onTick %tmp.11 76 31 37 const ];
+        %tmp.12 = invoke %tmp.8 %tmp.9(%tmp.11);
+        %tmp.13 = 1000;
+        %tmp.14 = true;
+        invoke %tmp.6 %tmp.7(%tmp.12, %tmp.13, %tmp.14);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 78 8 ]
+        symbol [ Sensor %tmp.15 78 8 14 ];
+        %tmp.15 = getm $.Toybox.Sensor;
+        symbol [ setEnabledSensors %tmp.16 78 15 32 ];
+        %tmp.16 = getv function %tmp.15 :setEnabledSensors;
+        %tmp.17 = newa 1;
+        symbol [ Sensor %tmp.18 78 34 40 ];
+        %tmp.18 = getm $.Toybox.Sensor;
+        symbol [ SENSOR_HEARTRATE %tmp.19 78 41 57 ];
+        %tmp.19 = getv %tmp.18 :SENSOR_HEARTRATE;
+        %tmp.20 = dup %tmp.17;
+        %tmp.21 = aputv %tmp.20 0 %tmp.19;
+        invoke %tmp.15 %tmp.16(%tmp.21);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 79 8 ]
+        symbol [ Sensor %tmp.22 79 8 14 ];
+        %tmp.22 = getm $.Toybox.Sensor;
+        symbol [ enableSensorEvents %tmp.23 79 15 33 ];
+        %tmp.23 = getv function %tmp.22 :enableSensorEvents;
+        %tmp.24 = self;
+        symbol [ method %tmp.25 79 34 40 ];
+        %tmp.25 = getv function %tmp.24 :method;
+        %tmp.27 = const :onSensor;
+        symbol [ onSensor %tmp.27 79 42 50 const ];
+        %tmp.28 = invoke %tmp.24 %tmp.25(%tmp.27);
+        invoke %tmp.22 %tmp.23(%tmp.28);
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_74_30_80_4_stop:
+    }
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 82; @symbol_functiondef = [onHide,82,13,19]; ]
+    function onHide() as Void {
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_82_30_89_4_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 83 8 ]
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_83_8_86_8_if_stmt:
+        symbol [ _refresh %tmp.2 83 12 20 ];
+        %tmp.2 = getv ? :_refresh;
+        %tmp.3 = null;
+        %tmp.4 = ne %tmp.2 %tmp.3;
+        bf %tmp.4 @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_83_8_86_8_if_end;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_83_8_86_8_if_true:
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_83_30_86_8_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 84 12 ]
+        symbol [ _refresh %tmp.6 84 12 20 ];
+        %tmp.6 = getv ? :_refresh;
+        %tmp.7 = as %tmp.6 { (!Null) };
+        symbol [ stop %tmp.8 84 21 25 ];
+        %tmp.8 = getv function %tmp.7 :stop;
+        invoke %tmp.7 %tmp.8();
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 85 12 ]
+        %tmp.9 = null;
+        symbol [ _refresh ? 85 12 20 ];
+        putv self :_refresh %tmp.9;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_83_30_86_8_stop:
+        goto @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_83_8_86_8_if_end;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_83_8_86_8_if_end:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 87 8 ]
+        symbol [ Sensor %tmp.10 87 8 14 ];
+        %tmp.10 = getm $.Toybox.Sensor;
+        symbol [ enableSensorEvents %tmp.11 87 15 33 ];
+        %tmp.11 = getv function %tmp.10 :enableSensorEvents;
+        %tmp.12 = null;
+        invoke %tmp.10 %tmp.11(%tmp.12);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 88 8 ]
+        symbol [ Sensor %tmp.13 88 8 14 ];
+        %tmp.13 = getm $.Toybox.Sensor;
+        symbol [ setEnabledSensors %tmp.14 88 15 32 ];
+        %tmp.14 = getv function %tmp.13 :setEnabledSensors;
+        %tmp.15 = newa 0;
+        invoke %tmp.13 %tmp.14(%tmp.15);
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_82_30_89_4_stop:
+    }
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 91; @symbol_functiondef = [onSensor,91,13,21]; @symbol_param<0> = [info,91,22,26]; @symbol_param<0>_type<0> = [Sensor,91,30,36]; @symbol_param<0>_type<1> = [Info,91,37,41]; ]
+    function onSensor(info as Sensor.Info) as Void {
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_91_51_93_4_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 92 8 ]
+        %tmp.1 = lgetv %info;
+        symbol [ info %tmp.1 92 14 18 ];
+        symbol [ heartRate %tmp.2 92 19 28 ];
+        %tmp.2 = getv %tmp.1 :heartRate;
+        symbol [ _hr ? 92 8 11 ];
+        putv self :_hr %tmp.2;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_91_51_93_4_stop:
+    }
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 95; @symbol_functiondef = [onTick,95,13,19]; ]
+    function onTick() as Void {
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_95_30_97_4_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 96 8 ]
+        symbol [ WatchUi %tmp.1 96 8 15 ];
+        %tmp.1 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.2 96 16 29 ];
+        %tmp.2 = getv function %tmp.1 :requestUpdate;
+        invoke %tmp.1 %tmp.2();
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_95_30_97_4_stop:
+    }
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 101; @symbol_functiondef = [beginDrag,101,13,22]; @symbol_param<0> = [y,101,23,24]; @symbol_param<0>_type<0> = [Number,101,28,34]; ]
+    function beginDrag(y as Number) as Void {
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_101_44_104_4_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 102 8 ]
+        %tmp.1 = lgetv %y;
+        symbol [ y %tmp.1 102 22 23 ];
+        symbol [ _dragStartY ? 102 8 19 ];
+        putv self :_dragStartY %tmp.1;
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 103 8 ]
+        symbol [ _scrollY %tmp.3 103 27 35 ];
+        %tmp.3 = getv ? :_scrollY;
+        symbol [ _dragStartScroll ? 103 8 24 ];
+        putv self :_dragStartScroll %tmp.3;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_101_44_104_4_stop:
+    }
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 106; @symbol_functiondef = [dragTo,106,13,19]; @symbol_param<0> = [y,106,20,21]; @symbol_param<0>_type<0> = [Number,106,25,31]; ]
+    function dragTo(y as Number) as Void {
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_106_41_112_4_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 107 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_106_41_112_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_106_41_112_4_stop" ]
+        %ns.1 = local;
+        symbol [ ns %ns.1 107 12 14 ];
+        symbol [ _dragStartScroll %tmp.2 107 17 33 ];
+        %tmp.2 = getv ? :_dragStartScroll;
+        symbol [ _dragStartY %tmp.4 107 37 48 ];
+        %tmp.4 = getv ? :_dragStartY;
+        %tmp.5 = lgetv %y;
+        symbol [ y %tmp.5 107 51 52 ];
+        %tmp.6 = sub %tmp.4 %tmp.5;
+        %tmp.7 = add %tmp.2 %tmp.6;
+        lputv %ns.1 %tmp.7;
+        symbol [ ns %ns.1 107 12 14 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 108 8 ]
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_108_8_108_30_if_stmt:
+        %tmp.8 = lgetv %ns.1;
+        symbol [ ns %tmp.8 108 12 14 ];
+        %tmp.9 = 0;
+        %tmp.10 = lt %tmp.8 %tmp.9;
+        bf %tmp.10 @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_108_8_108_30_if_end;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_108_8_108_30_if_true:
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_108_20_108_30_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 108 22 ]
+        %tmp.11 = 0;
+        lputv %ns.1 %tmp.11;
+        symbol [ ns %ns.1 108 22 24 ];
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_108_20_108_30_stop:
+        goto @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_108_8_108_30_if_end;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_108_8_108_30_if_end:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 109 8 ]
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_109_8_109_48_if_stmt:
+        %tmp.12 = lgetv %ns.1;
+        symbol [ ns %tmp.12 109 12 14 ];
+        symbol [ _maxScroll %tmp.14 109 17 27 ];
+        %tmp.14 = getv ? :_maxScroll;
+        %tmp.15 = gt %tmp.12 %tmp.14;
+        bf %tmp.15 @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_109_8_109_48_if_end;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_109_8_109_48_if_true:
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_109_29_109_48_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 109 31 ]
+        symbol [ _maxScroll %tmp.17 109 36 46 ];
+        %tmp.17 = getv ? :_maxScroll;
+        lputv %ns.1 %tmp.17;
+        symbol [ ns %ns.1 109 31 33 ];
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_109_29_109_48_stop:
+        goto @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_109_8_109_48_if_end;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_109_8_109_48_if_end:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 110 8 ]
+        %tmp.18 = lgetv %ns.1;
+        symbol [ ns %tmp.18 110 19 21 ];
+        symbol [ _scrollY ? 110 8 16 ];
+        putv self :_scrollY %tmp.18;
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 111 8 ]
+        symbol [ WatchUi %tmp.19 111 8 15 ];
+        %tmp.19 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.20 111 16 29 ];
+        %tmp.20 = getv function %tmp.19 :requestUpdate;
+        invoke %tmp.19 %tmp.20();
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_106_41_112_4_stop:
+    }
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 116; @symbol_functiondef = [onUpdate,116,13,21]; @symbol_param<0> = [dc,116,22,24]; @symbol_param<0>_type<0> = [Dc,116,28,30]; ]
+    function onUpdate(dc as Dc) as Void {
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_116_40_144_4_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 117 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_116_40_144_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_116_40_144_4_stop" ]
+        %w.1 = local;
+        symbol [ w %w.1 117 12 13 ];
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 117 16 18 ];
+        symbol [ getWidth %tmp.2 117 19 27 ];
+        %tmp.2 = getv function %tmp.1 :getWidth;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %w.1 %tmp.3;
+        symbol [ w %w.1 117 12 13 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 118 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_116_40_144_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_116_40_144_4_stop" ]
+        %h.2 = local;
+        symbol [ h %h.2 118 12 13 ];
+        %tmp.4 = lgetv %dc;
+        symbol [ dc %tmp.4 118 16 18 ];
+        symbol [ getHeight %tmp.5 118 19 28 ];
+        %tmp.5 = getv function %tmp.4 :getHeight;
+        %tmp.6 = invoke %tmp.4 %tmp.5();
+        lputv %h.2 %tmp.6;
+        symbol [ h %h.2 118 12 13 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 120 8 ]
+        %tmp.7 = lgetv %dc;
+        symbol [ dc %tmp.7 120 8 10 ];
+        symbol [ setColor %tmp.8 120 11 19 ];
+        %tmp.8 = getv function %tmp.7 :setColor;
+        symbol [ Graphics %tmp.9 120 20 28 ];
+        %tmp.9 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.10 120 29 40 ];
+        %tmp.10 = getv %tmp.9 :COLOR_WHITE;
+        symbol [ Graphics %tmp.11 120 42 50 ];
+        %tmp.11 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.12 120 51 62 ];
+        %tmp.12 = getv %tmp.11 :COLOR_BLACK;
+        invoke %tmp.7 %tmp.8(%tmp.10, %tmp.12);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 121 8 ]
+        %tmp.13 = lgetv %dc;
+        symbol [ dc %tmp.13 121 8 10 ];
+        symbol [ clear %tmp.14 121 11 16 ];
+        %tmp.14 = getv function %tmp.13 :clear;
+        invoke %tmp.13 %tmp.14();
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 124 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_116_40_144_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_116_40_144_4_stop" ]
+        %secs.3 = local;
+        symbol [ secs %secs.3 124 12 16 ];
+        symbol [ model %tmp.16 124 19 24 ];
+        %tmp.16 = getv ? :model;
+        symbol [ elapsedSetSeconds %tmp.17 124 25 42 ];
+        %tmp.17 = getv function %tmp.16 :elapsedSetSeconds;
+        %tmp.18 = invoke %tmp.16 %tmp.17();
+        lputv %secs.3 %tmp.18;
+        symbol [ secs %secs.3 124 12 16 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 125 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_116_40_144_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_116_40_144_4_stop" ]
+        %timeStr.4 = local;
+        symbol [ timeStr %timeStr.4 125 12 19 ];
+        symbol [ Lang %tmp.19 125 22 26 ];
+        %tmp.19 = getm $.Toybox.Lang;
+        symbol [ format %tmp.20 125 27 33 ];
+        %tmp.20 = getv function %tmp.19 :format;
+        %tmp.21 = "$1$:$2$";
+        %tmp.22 = newa 2;
+        %tmp.23 = lgetv %secs.3;
+        symbol [ secs %tmp.23 125 46 50 ];
+        %tmp.24 = 60;
+        %tmp.25 = div %tmp.23 %tmp.24;
+        %tmp.26 = dup %tmp.22;
+        %tmp.27 = aputv %tmp.26 0 %tmp.25;
+        %tmp.28 = lgetv %secs.3;
+        symbol [ secs %tmp.28 125 58 62 ];
+        %tmp.29 = 60;
+        %tmp.30 = mod %tmp.28 %tmp.29;
+        symbol [ format %tmp.31 125 69 75 ];
+        %tmp.31 = getv function %tmp.30 :format;
+        %tmp.32 = "%02d";
+        %tmp.33 = invoke %tmp.30 %tmp.31(%tmp.32);
+        %tmp.34 = dup %tmp.27;
+        %tmp.35 = aputv %tmp.34 1 %tmp.33;
+        %tmp.36 = invoke %tmp.19 %tmp.20(%tmp.21, %tmp.35);
+        lputv %timeStr.4 %tmp.36;
+        symbol [ timeStr %timeStr.4 125 12 19 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 126 8 ]
+        %tmp.37 = lgetv %dc;
+        symbol [ dc %tmp.37 126 8 10 ];
+        symbol [ setColor %tmp.38 126 11 19 ];
+        %tmp.38 = getv function %tmp.37 :setColor;
+        symbol [ Graphics %tmp.39 126 20 28 ];
+        %tmp.39 = getm $.Toybox.Graphics;
+        symbol [ COLOR_LT_GRAY %tmp.40 126 29 42 ];
+        %tmp.40 = getv %tmp.39 :COLOR_LT_GRAY;
+        symbol [ Graphics %tmp.41 126 44 52 ];
+        %tmp.41 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.42 126 53 70 ];
+        %tmp.42 = getv %tmp.41 :COLOR_TRANSPARENT;
+        invoke %tmp.37 %tmp.38(%tmp.40, %tmp.42);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 127 8 ]
+        %tmp.43 = lgetv %dc;
+        symbol [ dc %tmp.43 127 8 10 ];
+        symbol [ drawText %tmp.44 127 11 19 ];
+        %tmp.44 = getv function %tmp.43 :drawText;
+        %tmp.45 = lgetv %w.1;
+        symbol [ w %tmp.45 127 20 21 ];
+        %tmp.46 = 2;
+        %tmp.47 = div %tmp.45 %tmp.46;
+        symbol [ _timeY %tmp.49 127 27 33 ];
+        %tmp.49 = getv ? :_timeY;
+        symbol [ _scrollY %tmp.51 127 36 44 ];
+        %tmp.51 = getv ? :_scrollY;
+        %tmp.52 = sub %tmp.49 %tmp.51;
+        symbol [ Graphics %tmp.53 127 46 54 ];
+        %tmp.53 = getm $.Toybox.Graphics;
+        symbol [ FONT_TINY %tmp.54 127 55 64 ];
+        %tmp.54 = getv %tmp.53 :FONT_TINY;
+        %tmp.55 = lgetv %timeStr.4;
+        symbol [ timeStr %tmp.55 127 66 73 ];
+        symbol [ Graphics %tmp.56 128 12 20 ];
+        %tmp.56 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.57 128 21 40 ];
+        %tmp.57 = getv %tmp.56 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.43 %tmp.44(%tmp.47, %tmp.52, %tmp.54, %tmp.55, %tmp.57);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 131 8 ]
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_131_8_135_8_if_stmt:
+        symbol [ model %tmp.59 131 12 17 ];
+        %tmp.59 = getv ? :model;
+        symbol [ closedSets %tmp.60 131 18 28 ];
+        %tmp.60 = getv %tmp.59 :closedSets;
+        symbol [ size %tmp.61 131 29 33 ];
+        %tmp.61 = getv function %tmp.60 :size;
+        %tmp.62 = invoke %tmp.60 %tmp.61();
+        %tmp.63 = 0;
+        %tmp.64 = gt %tmp.62 %tmp.63;
+        bf %tmp.64 @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_131_8_135_8_if_end;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_131_8_135_8_if_true:
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_131_41_135_8_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 132 12 ]
+        %tmp.65 = lgetv %dc;
+        symbol [ dc %tmp.65 132 12 14 ];
+        symbol [ setColor %tmp.66 132 15 23 ];
+        %tmp.66 = getv function %tmp.65 :setColor;
+        symbol [ Graphics %tmp.67 132 24 32 ];
+        %tmp.67 = getm $.Toybox.Graphics;
+        symbol [ COLOR_LT_GRAY %tmp.68 132 33 46 ];
+        %tmp.68 = getv %tmp.67 :COLOR_LT_GRAY;
+        symbol [ Graphics %tmp.69 132 48 56 ];
+        %tmp.69 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.70 132 57 74 ];
+        %tmp.70 = getv %tmp.69 :COLOR_TRANSPARENT;
+        invoke %tmp.65 %tmp.66(%tmp.68, %tmp.70);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 133 12 ]
+        %tmp.71 = lgetv %dc;
+        symbol [ dc %tmp.71 133 12 14 ];
+        symbol [ drawText %tmp.72 133 15 23 ];
+        %tmp.72 = getv function %tmp.71 :drawText;
+        %tmp.73 = lgetv %w.1;
+        symbol [ w %tmp.73 133 24 25 ];
+        %tmp.74 = 2;
+        %tmp.75 = div %tmp.73 %tmp.74;
+        symbol [ _closedY %tmp.77 133 31 39 ];
+        %tmp.77 = getv ? :_closedY;
+        symbol [ _scrollY %tmp.79 133 42 50 ];
+        %tmp.79 = getv ? :_scrollY;
+        %tmp.80 = sub %tmp.77 %tmp.79;
+        symbol [ Graphics %tmp.81 133 52 60 ];
+        %tmp.81 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.82 133 61 71 ];
+        %tmp.82 = getv %tmp.81 :FONT_XTINY;
+        %tmp.83 = self;
+        symbol [ setsToString %tmp.84 134 16 28 ];
+        %tmp.84 = getv function %tmp.83 :setsToString;
+        symbol [ model %tmp.86 134 29 34 ];
+        %tmp.86 = getv ? :model;
+        symbol [ closedSets %tmp.87 134 35 45 ];
+        %tmp.87 = getv %tmp.86 :closedSets;
+        %tmp.88 = invoke %tmp.83 %tmp.84(%tmp.87);
+        symbol [ Graphics %tmp.89 134 48 56 ];
+        %tmp.89 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.90 134 57 76 ];
+        %tmp.90 = getv %tmp.89 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.71 %tmp.72(%tmp.75, %tmp.80, %tmp.82, %tmp.88, %tmp.90);
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_131_41_135_8_stop:
+        goto @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_131_8_135_8_if_end;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_131_8_135_8_if_end:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 137 8 ]
+        %tmp.91 = self;
+        symbol [ drawBpmCircle %tmp.92 137 8 21 ];
+        %tmp.92 = getv function %tmp.91 :drawBpmCircle;
+        %tmp.93 = lgetv %dc;
+        symbol [ dc %tmp.93 137 22 24 ];
+        symbol [ _bpmCircle %tmp.95 137 26 36 ];
+        %tmp.95 = getv ? :_bpmCircle;
+        invoke %tmp.91 %tmp.92(%tmp.93, %tmp.95);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 138 8 ]
+        %tmp.96 = self;
+        symbol [ drawCircleButton %tmp.97 138 8 24 ];
+        %tmp.97 = getv function %tmp.96 :drawCircleButton;
+        %tmp.98 = lgetv %dc;
+        symbol [ dc %tmp.98 138 25 27 ];
+        symbol [ _winnerCircle %tmp.100 138 29 42 ];
+        %tmp.100 = getv ? :_winnerCircle;
+        symbol [ Graphics %tmp.101 138 44 52 ];
+        %tmp.101 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLUE %tmp.102 138 53 63 ];
+        %tmp.102 = getv %tmp.101 :COLOR_BLUE;
+        %tmp.103 = "W";
+        symbol [ model %tmp.105 138 70 75 ];
+        %tmp.105 = getv ? :model;
+        symbol [ setWinners %tmp.106 138 76 86 ];
+        %tmp.106 = getv %tmp.105 :setWinners;
+        invoke %tmp.96 %tmp.97(%tmp.98, %tmp.100, %tmp.102, %tmp.103, %tmp.106);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 139 8 ]
+        %tmp.107 = self;
+        symbol [ drawCircleButton %tmp.108 139 8 24 ];
+        %tmp.108 = getv function %tmp.107 :drawCircleButton;
+        %tmp.109 = lgetv %dc;
+        symbol [ dc %tmp.109 139 25 27 ];
+        symbol [ _errorCircle %tmp.111 139 29 41 ];
+        %tmp.111 = getv ? :_errorCircle;
+        symbol [ Graphics %tmp.112 139 43 51 ];
+        %tmp.112 = getm $.Toybox.Graphics;
+        symbol [ COLOR_ORANGE %tmp.113 139 52 64 ];
+        %tmp.113 = getv %tmp.112 :COLOR_ORANGE;
+        %tmp.114 = "U";
+        symbol [ model %tmp.116 139 71 76 ];
+        %tmp.116 = getv ? :model;
+        symbol [ setErrors %tmp.117 139 77 86 ];
+        %tmp.117 = getv %tmp.116 :setErrors;
+        invoke %tmp.107 %tmp.108(%tmp.109, %tmp.111, %tmp.113, %tmp.114, %tmp.117);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 140 8 ]
+        %tmp.118 = self;
+        symbol [ drawCircleButton %tmp.119 140 8 24 ];
+        %tmp.119 = getv function %tmp.118 :drawCircleButton;
+        %tmp.120 = lgetv %dc;
+        symbol [ dc %tmp.120 140 25 27 ];
+        symbol [ _wonCircle %tmp.122 140 29 39 ];
+        %tmp.122 = getv ? :_wonCircle;
+        symbol [ Graphics %tmp.123 140 41 49 ];
+        %tmp.123 = getm $.Toybox.Graphics;
+        symbol [ COLOR_GREEN %tmp.124 140 50 61 ];
+        %tmp.124 = getv %tmp.123 :COLOR_GREEN;
+        %tmp.125 = "W";
+        symbol [ model %tmp.127 140 68 73 ];
+        %tmp.127 = getv ? :model;
+        symbol [ usGames %tmp.128 140 74 81 ];
+        %tmp.128 = getv %tmp.127 :usGames;
+        invoke %tmp.118 %tmp.119(%tmp.120, %tmp.122, %tmp.124, %tmp.125, %tmp.128);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 141 8 ]
+        %tmp.129 = self;
+        symbol [ drawCircleButton %tmp.130 141 8 24 ];
+        %tmp.130 = getv function %tmp.129 :drawCircleButton;
+        %tmp.131 = lgetv %dc;
+        symbol [ dc %tmp.131 141 25 27 ];
+        symbol [ _lostCircle %tmp.133 141 29 40 ];
+        %tmp.133 = getv ? :_lostCircle;
+        symbol [ Graphics %tmp.134 141 42 50 ];
+        %tmp.134 = getm $.Toybox.Graphics;
+        symbol [ COLOR_RED %tmp.135 141 51 60 ];
+        %tmp.135 = getv %tmp.134 :COLOR_RED;
+        %tmp.136 = "L";
+        symbol [ model %tmp.138 141 67 72 ];
+        %tmp.138 = getv ? :model;
+        symbol [ themGames %tmp.139 141 73 82 ];
+        %tmp.139 = getv %tmp.138 :themGames;
+        invoke %tmp.129 %tmp.130(%tmp.131, %tmp.133, %tmp.135, %tmp.136, %tmp.139);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 143 8 ]
+        %tmp.140 = self;
+        symbol [ drawScrollbar %tmp.141 143 8 21 ];
+        %tmp.141 = getv function %tmp.140 :drawScrollbar;
+        %tmp.142 = lgetv %dc;
+        symbol [ dc %tmp.142 143 22 24 ];
+        %tmp.143 = lgetv %w.1;
+        symbol [ w %tmp.143 143 26 27 ];
+        %tmp.144 = lgetv %h.2;
+        symbol [ h %tmp.144 143 29 30 ];
+        invoke %tmp.140 %tmp.141(%tmp.142, %tmp.143, %tmp.144);
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_116_40_144_4_stop:
+    }
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 146; @symbol_functiondef = [setsToString,146,21,33]; @symbol_param<0> = [sets,146,34,38]; @symbol_param<0>_type<0> = [Array,146,42,47]; @symbol_return<0> = [String,146,52,58]; ]
+    private
+    function setsToString(sets as Array) as String {
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_146_59_153_4_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 147 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_146_59_153_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_146_59_153_4_stop" ]
+        %str.1 = local;
+        symbol [ str %str.1 147 12 15 ];
+        %tmp.1 = "";
+        lputv %str.1 %tmp.1;
+        symbol [ str %str.1 147 12 15 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 148 8 ]
+        for @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_148_8_151_8_for_test @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_148_8_151_8_for_incr @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_148_8_151_8_for_end;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_148_8_151_8_for_init:
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_148_8_151_8_for_begin" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_148_8_151_8_for_end" ]
+        %i.2 = local;
+        symbol [ i %i.2 148 17 18 ];
+        %tmp.2 = 0;
+        lputv %i.2 %tmp.2;
+        symbol [ i %i.2 148 17 18 ];
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_148_8_151_8_for_test:
+        %tmp.3 = lgetv %i.2;
+        symbol [ i %tmp.3 148 24 25 ];
+        %tmp.4 = lgetv %sets;
+        symbol [ sets %tmp.4 148 28 32 ];
+        symbol [ size %tmp.5 148 33 37 ];
+        %tmp.5 = getv function %tmp.4 :size;
+        %tmp.6 = invoke %tmp.4 %tmp.5();
+        %tmp.7 = lt %tmp.3 %tmp.6;
+        bf %tmp.7 @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_148_8_151_8_for_end;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_148_8_151_8_for_begin:
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_148_49_151_8_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 149 12 ]
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_149_12_149_38_if_stmt:
+        %tmp.8 = lgetv %i.2;
+        symbol [ i %tmp.8 149 16 17 ];
+        %tmp.9 = 0;
+        %tmp.10 = gt %tmp.8 %tmp.9;
+        bf %tmp.10 @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_149_12_149_38_if_end;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_149_12_149_38_if_true:
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_149_23_149_38_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 149 25 ]
+        %tmp.11 = lgetv %str.1;
+        symbol [ str %tmp.11 149 25 28 ];
+        %tmp.12 = "  ";
+        %tmp.13 = add %tmp.11 %tmp.12;
+        lputv %str.1 %tmp.13;
+        symbol [ str %str.1 149 25 28 ];
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_149_23_149_38_stop:
+        goto @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_149_12_149_38_if_end;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_149_12_149_38_if_end:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 150 12 ]
+        %tmp.14 = lgetv %str.1;
+        symbol [ str %tmp.14 150 12 15 ];
+        symbol [ Lang %tmp.15 150 19 23 ];
+        %tmp.15 = getm $.Toybox.Lang;
+        symbol [ format %tmp.16 150 24 30 ];
+        %tmp.16 = getv function %tmp.15 :format;
+        %tmp.17 = "$1$-$2$";
+        %tmp.18 = newa 2;
+        %tmp.19 = lgetv %sets;
+        symbol [ sets %tmp.19 150 43 47 ];
+        %tmp.20 = lgetv %i.2;
+        symbol [ i %tmp.20 150 48 49 ];
+        %tmp.21 = agetv %tmp.19 %tmp.20;
+        %tmp.22 = 0;
+        %tmp.23 = agetv %tmp.21 %tmp.22;
+        %tmp.24 = dup %tmp.18;
+        %tmp.25 = aputv %tmp.24 0 %tmp.23;
+        %tmp.26 = lgetv %sets;
+        symbol [ sets %tmp.26 150 55 59 ];
+        %tmp.27 = lgetv %i.2;
+        symbol [ i %tmp.27 150 60 61 ];
+        %tmp.28 = agetv %tmp.26 %tmp.27;
+        %tmp.29 = 1;
+        %tmp.30 = agetv %tmp.28 %tmp.29;
+        %tmp.31 = dup %tmp.25;
+        %tmp.32 = aputv %tmp.31 1 %tmp.30;
+        %tmp.33 = invoke %tmp.15 %tmp.16(%tmp.17, %tmp.32);
+        %tmp.34 = add %tmp.14 %tmp.33;
+        lputv %str.1 %tmp.34;
+        symbol [ str %str.1 150 12 15 ];
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_148_49_151_8_stop:
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_148_8_151_8_for_incr:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 148 ]
+        %tmp.35 = lgetv %i.2;
+        symbol [ i %tmp.35 148 41 42 ];
+        %tmp.36 = 1;
+        %tmp.37 = add %tmp.35 %tmp.36;
+        lputv %i.2 %tmp.37;
+        symbol [ i %i.2 148 41 42 ];
+        goto @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_148_8_151_8_for_test;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_148_8_151_8_for_end:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 152 8 ]
+        %tmp.38 = lgetv %str.1;
+        symbol [ str %tmp.38 152 15 18 ];
+        ret %tmp.38;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_146_59_153_4_stop:
+    }
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 157; @symbol_functiondef = [drawCircleButton,157,21,37]; @symbol_param<0> = [dc,157,38,40]; @symbol_param<0>_type<0> = [Dc,157,44,46]; @symbol_param<1> = [c,157,48,49]; @symbol_param<1>_type<0> = [Array,157,53,58]; @symbol_param<2> = [borderColor,157,60,71]; @symbol_param<2>_type<0> = [Number,157,75,81]; @symbol_param<3> = [letter,158,12,18]; @symbol_param<3>_type<0> = [String,158,22,28]; @symbol_param<4> = [count,158,30,35]; @symbol_param<4>_type<0> = [Number,158,39,45]; ]
+    private
+    function drawCircleButton(dc as Dc, c as Array, borderColor as Number, letter as String, count as Number) as Void {
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_158_55_173_4_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 159 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_158_55_173_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_158_55_173_4_stop" ]
+        %cx.1 = local;
+        symbol [ cx %cx.1 159 12 14 ];
+        %tmp.1 = lgetv %c;
+        symbol [ c %tmp.1 159 17 18 ];
+        %tmp.2 = 0;
+        %tmp.3 = agetv %tmp.1 %tmp.2;
+        lputv %cx.1 %tmp.3;
+        symbol [ cx %cx.1 159 12 14 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 160 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_158_55_173_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_158_55_173_4_stop" ]
+        %cy.2 = local;
+        symbol [ cy %cy.2 160 12 14 ];
+        %tmp.4 = lgetv %c;
+        symbol [ c %tmp.4 160 17 18 ];
+        %tmp.5 = 1;
+        %tmp.6 = agetv %tmp.4 %tmp.5;
+        symbol [ _scrollY %tmp.8 160 24 32 ];
+        %tmp.8 = getv ? :_scrollY;
+        %tmp.9 = sub %tmp.6 %tmp.8;
+        lputv %cy.2 %tmp.9;
+        symbol [ cy %cy.2 160 12 14 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 161 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_158_55_173_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_158_55_173_4_stop" ]
+        %r.3 = local;
+        symbol [ r %r.3 161 12 13 ];
+        %tmp.10 = lgetv %c;
+        symbol [ c %tmp.10 161 16 17 ];
+        %tmp.11 = 2;
+        %tmp.12 = agetv %tmp.10 %tmp.11;
+        lputv %r.3 %tmp.12;
+        symbol [ r %r.3 161 12 13 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 163 8 ]
+        %tmp.13 = lgetv %dc;
+        symbol [ dc %tmp.13 163 8 10 ];
+        symbol [ setColor %tmp.14 163 11 19 ];
+        %tmp.14 = getv function %tmp.13 :setColor;
+        %tmp.15 = lgetv %borderColor;
+        symbol [ borderColor %tmp.15 163 20 31 ];
+        symbol [ Graphics %tmp.16 163 33 41 ];
+        %tmp.16 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.17 163 42 59 ];
+        %tmp.17 = getv %tmp.16 :COLOR_TRANSPARENT;
+        invoke %tmp.13 %tmp.14(%tmp.15, %tmp.17);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 164 8 ]
+        %tmp.18 = lgetv %dc;
+        symbol [ dc %tmp.18 164 8 10 ];
+        symbol [ setPenWidth %tmp.19 164 11 22 ];
+        %tmp.19 = getv function %tmp.18 :setPenWidth;
+        %tmp.20 = 3;
+        invoke %tmp.18 %tmp.19(%tmp.20);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 165 8 ]
+        %tmp.21 = lgetv %dc;
+        symbol [ dc %tmp.21 165 8 10 ];
+        symbol [ drawCircle %tmp.22 165 11 21 ];
+        %tmp.22 = getv function %tmp.21 :drawCircle;
+        %tmp.23 = lgetv %cx.1;
+        symbol [ cx %tmp.23 165 22 24 ];
+        %tmp.24 = lgetv %cy.2;
+        symbol [ cy %tmp.24 165 26 28 ];
+        %tmp.25 = lgetv %r.3;
+        symbol [ r %tmp.25 165 30 31 ];
+        invoke %tmp.21 %tmp.22(%tmp.23, %tmp.24, %tmp.25);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 166 8 ]
+        %tmp.26 = lgetv %dc;
+        symbol [ dc %tmp.26 166 8 10 ];
+        symbol [ setPenWidth %tmp.27 166 11 22 ];
+        %tmp.27 = getv function %tmp.26 :setPenWidth;
+        %tmp.28 = 1;
+        invoke %tmp.26 %tmp.27(%tmp.28);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 168 8 ]
+        %tmp.29 = lgetv %dc;
+        symbol [ dc %tmp.29 168 8 10 ];
+        symbol [ setColor %tmp.30 168 11 19 ];
+        %tmp.30 = getv function %tmp.29 :setColor;
+        symbol [ Graphics %tmp.31 168 20 28 ];
+        %tmp.31 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.32 168 29 40 ];
+        %tmp.32 = getv %tmp.31 :COLOR_WHITE;
+        symbol [ Graphics %tmp.33 168 42 50 ];
+        %tmp.33 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.34 168 51 68 ];
+        %tmp.34 = getv %tmp.33 :COLOR_TRANSPARENT;
+        invoke %tmp.29 %tmp.30(%tmp.32, %tmp.34);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 169 8 ]
+        %tmp.35 = lgetv %dc;
+        symbol [ dc %tmp.35 169 8 10 ];
+        symbol [ drawText %tmp.36 169 11 19 ];
+        %tmp.36 = getv function %tmp.35 :drawText;
+        %tmp.37 = lgetv %cx.1;
+        symbol [ cx %tmp.37 169 20 22 ];
+        %tmp.38 = lgetv %cy.2;
+        symbol [ cy %tmp.38 169 24 26 ];
+        %tmp.39 = lgetv %r.3;
+        symbol [ r %tmp.39 169 30 31 ];
+        %tmp.40 = 0.40;
+        %tmp.41 = mul %tmp.39 %tmp.40;
+        symbol [ toNumber %tmp.42 169 40 48 ];
+        %tmp.42 = getv function %tmp.41 :toNumber;
+        %tmp.43 = invoke %tmp.41 %tmp.42();
+        %tmp.44 = sub %tmp.38 %tmp.43;
+        symbol [ Graphics %tmp.45 169 52 60 ];
+        %tmp.45 = getm $.Toybox.Graphics;
+        symbol [ FONT_TINY %tmp.46 169 61 70 ];
+        %tmp.46 = getv %tmp.45 :FONT_TINY;
+        %tmp.47 = lgetv %letter;
+        symbol [ letter %tmp.47 169 72 78 ];
+        symbol [ Graphics %tmp.48 170 12 20 ];
+        %tmp.48 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.49 170 21 40 ];
+        %tmp.49 = getv %tmp.48 :TEXT_JUSTIFY_CENTER;
+        symbol [ Graphics %tmp.50 170 43 51 ];
+        %tmp.50 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_VCENTER %tmp.51 170 52 72 ];
+        %tmp.51 = getv %tmp.50 :TEXT_JUSTIFY_VCENTER;
+        %tmp.52 = bitor %tmp.49 %tmp.51;
+        invoke %tmp.35 %tmp.36(%tmp.37, %tmp.44, %tmp.46, %tmp.47, %tmp.52);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 171 8 ]
+        %tmp.53 = lgetv %dc;
+        symbol [ dc %tmp.53 171 8 10 ];
+        symbol [ drawText %tmp.54 171 11 19 ];
+        %tmp.54 = getv function %tmp.53 :drawText;
+        %tmp.55 = lgetv %cx.1;
+        symbol [ cx %tmp.55 171 20 22 ];
+        %tmp.56 = lgetv %cy.2;
+        symbol [ cy %tmp.56 171 24 26 ];
+        %tmp.57 = lgetv %r.3;
+        symbol [ r %tmp.57 171 30 31 ];
+        %tmp.58 = 0.18;
+        %tmp.59 = mul %tmp.57 %tmp.58;
+        symbol [ toNumber %tmp.60 171 40 48 ];
+        %tmp.60 = getv function %tmp.59 :toNumber;
+        %tmp.61 = invoke %tmp.59 %tmp.60();
+        %tmp.62 = add %tmp.56 %tmp.61;
+        symbol [ Graphics %tmp.63 171 52 60 ];
+        %tmp.63 = getm $.Toybox.Graphics;
+        symbol [ FONT_NUMBER_MILD %tmp.64 171 61 77 ];
+        %tmp.64 = getv %tmp.63 :FONT_NUMBER_MILD;
+        %tmp.65 = lgetv %count;
+        symbol [ count %tmp.65 172 12 17 ];
+        symbol [ toString %tmp.66 172 18 26 ];
+        %tmp.66 = getv function %tmp.65 :toString;
+        %tmp.67 = invoke %tmp.65 %tmp.66();
+        symbol [ Graphics %tmp.68 172 30 38 ];
+        %tmp.68 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.69 172 39 58 ];
+        %tmp.69 = getv %tmp.68 :TEXT_JUSTIFY_CENTER;
+        symbol [ Graphics %tmp.70 172 61 69 ];
+        %tmp.70 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_VCENTER %tmp.71 172 70 90 ];
+        %tmp.71 = getv %tmp.70 :TEXT_JUSTIFY_VCENTER;
+        %tmp.72 = bitor %tmp.69 %tmp.71;
+        invoke %tmp.53 %tmp.54(%tmp.55, %tmp.62, %tmp.64, %tmp.67, %tmp.72);
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_158_55_173_4_stop:
+    }
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 176; @symbol_functiondef = [drawBpmCircle,176,21,34]; @symbol_param<0> = [dc,176,35,37]; @symbol_param<0>_type<0> = [Dc,176,41,43]; @symbol_param<1> = [c,176,45,46]; @symbol_param<1>_type<0> = [Array,176,50,55]; ]
+    private
+    function drawBpmCircle(dc as Dc, c as Array) as Void {
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_176_65_191_4_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 177 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_176_65_191_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_176_65_191_4_stop" ]
+        %cx.1 = local;
+        symbol [ cx %cx.1 177 12 14 ];
+        %tmp.1 = lgetv %c;
+        symbol [ c %tmp.1 177 17 18 ];
+        %tmp.2 = 0;
+        %tmp.3 = agetv %tmp.1 %tmp.2;
+        lputv %cx.1 %tmp.3;
+        symbol [ cx %cx.1 177 12 14 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 178 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_176_65_191_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_176_65_191_4_stop" ]
+        %cy.2 = local;
+        symbol [ cy %cy.2 178 12 14 ];
+        %tmp.4 = lgetv %c;
+        symbol [ c %tmp.4 178 17 18 ];
+        %tmp.5 = 1;
+        %tmp.6 = agetv %tmp.4 %tmp.5;
+        symbol [ _scrollY %tmp.8 178 24 32 ];
+        %tmp.8 = getv ? :_scrollY;
+        %tmp.9 = sub %tmp.6 %tmp.8;
+        lputv %cy.2 %tmp.9;
+        symbol [ cy %cy.2 178 12 14 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 179 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_176_65_191_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_176_65_191_4_stop" ]
+        %r.3 = local;
+        symbol [ r %r.3 179 12 13 ];
+        %tmp.10 = lgetv %c;
+        symbol [ c %tmp.10 179 16 17 ];
+        %tmp.11 = 2;
+        %tmp.12 = agetv %tmp.10 %tmp.11;
+        lputv %r.3 %tmp.12;
+        symbol [ r %r.3 179 12 13 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 181 8 ]
+        %tmp.13 = lgetv %dc;
+        symbol [ dc %tmp.13 181 8 10 ];
+        symbol [ setColor %tmp.14 181 11 19 ];
+        %tmp.14 = getv function %tmp.13 :setColor;
+        symbol [ Graphics %tmp.15 181 20 28 ];
+        %tmp.15 = getm $.Toybox.Graphics;
+        symbol [ COLOR_RED %tmp.16 181 29 38 ];
+        %tmp.16 = getv %tmp.15 :COLOR_RED;
+        symbol [ Graphics %tmp.17 181 40 48 ];
+        %tmp.17 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.18 181 49 66 ];
+        %tmp.18 = getv %tmp.17 :COLOR_TRANSPARENT;
+        invoke %tmp.13 %tmp.14(%tmp.16, %tmp.18);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 182 8 ]
+        %tmp.19 = lgetv %dc;
+        symbol [ dc %tmp.19 182 8 10 ];
+        symbol [ setPenWidth %tmp.20 182 11 22 ];
+        %tmp.20 = getv function %tmp.19 :setPenWidth;
+        %tmp.21 = 3;
+        invoke %tmp.19 %tmp.20(%tmp.21);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 183 8 ]
+        %tmp.22 = lgetv %dc;
+        symbol [ dc %tmp.22 183 8 10 ];
+        symbol [ drawCircle %tmp.23 183 11 21 ];
+        %tmp.23 = getv function %tmp.22 :drawCircle;
+        %tmp.24 = lgetv %cx.1;
+        symbol [ cx %tmp.24 183 22 24 ];
+        %tmp.25 = lgetv %cy.2;
+        symbol [ cy %tmp.25 183 26 28 ];
+        %tmp.26 = lgetv %r.3;
+        symbol [ r %tmp.26 183 30 31 ];
+        invoke %tmp.22 %tmp.23(%tmp.24, %tmp.25, %tmp.26);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 184 8 ]
+        %tmp.27 = lgetv %dc;
+        symbol [ dc %tmp.27 184 8 10 ];
+        symbol [ setPenWidth %tmp.28 184 11 22 ];
+        %tmp.28 = getv function %tmp.27 :setPenWidth;
+        %tmp.29 = 1;
+        invoke %tmp.27 %tmp.28(%tmp.29);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 186 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_176_65_191_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_176_65_191_4_stop" ]
+        %hrStr.4 = local;
+        symbol [ hrStr %hrStr.4 186 12 17 ];
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_186_20_186_56_begin:
+        symbol [ _hr %tmp.31 186 21 24 ];
+        %tmp.31 = getv ? :_hr;
+        %tmp.32 = null;
+        %tmp.33 = eq %tmp.31 %tmp.32;
+        bf %tmp.33 @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_186_20_186_56_else_false;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_186_20_186_56_true:
+        %tmp.34 = "--";
+        push %tmp.34;
+        goto @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_186_20_186_56_end;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_186_20_186_56_else_false:
+        symbol [ _hr %tmp.36 186 43 46 ];
+        %tmp.36 = getv ? :_hr;
+        %tmp.37 = as %tmp.36 { (!Null) };
+        symbol [ toString %tmp.38 186 47 55 ];
+        %tmp.38 = getv function %tmp.37 :toString;
+        %tmp.39 = invoke %tmp.37 %tmp.38();
+        push %tmp.39;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_186_20_186_56_end:
+        %tmp.40 = phi [%tmp.33 @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_186_20_186_56_begin] [%tmp.34 @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_186_20_186_56_true] [%tmp.39 @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_186_20_186_56_else_false] [%tmp.40 @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_186_20_186_56_end];
+        lputv %hrStr.4 %tmp.40;
+        symbol [ hrStr %hrStr.4 186 12 17 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 187 8 ]
+        %tmp.41 = lgetv %dc;
+        symbol [ dc %tmp.41 187 8 10 ];
+        symbol [ setColor %tmp.42 187 11 19 ];
+        %tmp.42 = getv function %tmp.41 :setColor;
+        symbol [ Graphics %tmp.43 187 20 28 ];
+        %tmp.43 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.44 187 29 40 ];
+        %tmp.44 = getv %tmp.43 :COLOR_WHITE;
+        symbol [ Graphics %tmp.45 187 42 50 ];
+        %tmp.45 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.46 187 51 68 ];
+        %tmp.46 = getv %tmp.45 :COLOR_TRANSPARENT;
+        invoke %tmp.41 %tmp.42(%tmp.44, %tmp.46);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 188 8 ]
+        %tmp.47 = lgetv %dc;
+        symbol [ dc %tmp.47 188 8 10 ];
+        symbol [ drawText %tmp.48 188 11 19 ];
+        %tmp.48 = getv function %tmp.47 :drawText;
+        %tmp.49 = lgetv %cx.1;
+        symbol [ cx %tmp.49 188 20 22 ];
+        %tmp.50 = lgetv %cy.2;
+        symbol [ cy %tmp.50 188 24 26 ];
+        %tmp.51 = lgetv %r.3;
+        symbol [ r %tmp.51 188 30 31 ];
+        %tmp.52 = 0.22;
+        %tmp.53 = mul %tmp.51 %tmp.52;
+        symbol [ toNumber %tmp.54 188 40 48 ];
+        %tmp.54 = getv function %tmp.53 :toNumber;
+        %tmp.55 = invoke %tmp.53 %tmp.54();
+        %tmp.56 = sub %tmp.50 %tmp.55;
+        symbol [ Graphics %tmp.57 188 52 60 ];
+        %tmp.57 = getm $.Toybox.Graphics;
+        symbol [ FONT_NUMBER_MILD %tmp.58 188 61 77 ];
+        %tmp.58 = getv %tmp.57 :FONT_NUMBER_MILD;
+        %tmp.59 = lgetv %hrStr.4;
+        symbol [ hrStr %tmp.59 188 79 84 ];
+        symbol [ Graphics %tmp.60 189 12 20 ];
+        %tmp.60 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.61 189 21 40 ];
+        %tmp.61 = getv %tmp.60 :TEXT_JUSTIFY_CENTER;
+        symbol [ Graphics %tmp.62 189 43 51 ];
+        %tmp.62 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_VCENTER %tmp.63 189 52 72 ];
+        %tmp.63 = getv %tmp.62 :TEXT_JUSTIFY_VCENTER;
+        %tmp.64 = bitor %tmp.61 %tmp.63;
+        invoke %tmp.47 %tmp.48(%tmp.49, %tmp.56, %tmp.58, %tmp.59, %tmp.64);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 190 8 ]
+        %tmp.65 = self;
+        symbol [ drawHeart %tmp.66 190 8 17 ];
+        %tmp.66 = getv function %tmp.65 :drawHeart;
+        %tmp.67 = lgetv %dc;
+        symbol [ dc %tmp.67 190 18 20 ];
+        %tmp.68 = lgetv %cx.1;
+        symbol [ cx %tmp.68 190 22 24 ];
+        %tmp.69 = lgetv %cy.2;
+        symbol [ cy %tmp.69 190 26 28 ];
+        %tmp.70 = lgetv %r.3;
+        symbol [ r %tmp.70 190 32 33 ];
+        %tmp.71 = 0.42;
+        %tmp.72 = mul %tmp.70 %tmp.71;
+        symbol [ toNumber %tmp.73 190 42 50 ];
+        %tmp.73 = getv function %tmp.72 :toNumber;
+        %tmp.74 = invoke %tmp.72 %tmp.73();
+        %tmp.75 = add %tmp.69 %tmp.74;
+        %tmp.76 = lgetv %r.3;
+        symbol [ r %tmp.76 190 55 56 ];
+        %tmp.77 = 0.42;
+        %tmp.78 = mul %tmp.76 %tmp.77;
+        symbol [ toNumber %tmp.79 190 65 73 ];
+        %tmp.79 = getv function %tmp.78 :toNumber;
+        %tmp.80 = invoke %tmp.78 %tmp.79();
+        symbol [ Graphics %tmp.81 190 77 85 ];
+        %tmp.81 = getm $.Toybox.Graphics;
+        symbol [ COLOR_RED %tmp.82 190 86 95 ];
+        %tmp.82 = getv %tmp.81 :COLOR_RED;
+        invoke %tmp.65 %tmp.66(%tmp.67, %tmp.68, %tmp.75, %tmp.80, %tmp.82);
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_176_65_191_4_stop:
+    }
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 195; @symbol_functiondef = [drawHeart,195,21,30]; @symbol_param<0> = [dc,195,31,33]; @symbol_param<0>_type<0> = [Dc,195,37,39]; @symbol_param<1> = [cx,195,41,43]; @symbol_param<1>_type<0> = [Number,195,47,53]; @symbol_param<2> = [cy,195,55,57]; @symbol_param<2>_type<0> = [Number,195,61,67]; @symbol_param<3> = [size,195,69,73]; @symbol_param<3>_type<0> = [Number,195,77,83]; @symbol_param<4> = [color,196,12,17]; @symbol_param<4>_type<0> = [Number,196,21,27]; ]
+    private
+    function drawHeart(dc as Dc, cx as Number, cy as Number, size as Number, color as Number) as Void {
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_196_37_202_4_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 197 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_196_37_202_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_196_37_202_4_stop" ]
+        %r.1 = local;
+        symbol [ r %r.1 197 12 13 ];
+        %tmp.1 = lgetv %size;
+        symbol [ size %tmp.1 197 16 20 ];
+        %tmp.2 = 4;
+        %tmp.3 = div %tmp.1 %tmp.2;
+        lputv %r.1 %tmp.3;
+        symbol [ r %r.1 197 12 13 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 198 8 ]
+        %tmp.4 = lgetv %dc;
+        symbol [ dc %tmp.4 198 8 10 ];
+        symbol [ setColor %tmp.5 198 11 19 ];
+        %tmp.5 = getv function %tmp.4 :setColor;
+        %tmp.6 = lgetv %color;
+        symbol [ color %tmp.6 198 20 25 ];
+        symbol [ Graphics %tmp.7 198 27 35 ];
+        %tmp.7 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.8 198 36 53 ];
+        %tmp.8 = getv %tmp.7 :COLOR_TRANSPARENT;
+        invoke %tmp.4 %tmp.5(%tmp.6, %tmp.8);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 199 8 ]
+        %tmp.9 = lgetv %dc;
+        symbol [ dc %tmp.9 199 8 10 ];
+        symbol [ fillCircle %tmp.10 199 11 21 ];
+        %tmp.10 = getv function %tmp.9 :fillCircle;
+        %tmp.11 = lgetv %cx;
+        symbol [ cx %tmp.11 199 22 24 ];
+        %tmp.12 = lgetv %r.1;
+        symbol [ r %tmp.12 199 27 28 ];
+        %tmp.13 = sub %tmp.11 %tmp.12;
+        %tmp.14 = lgetv %cy;
+        symbol [ cy %tmp.14 199 30 32 ];
+        %tmp.15 = lgetv %r.1;
+        symbol [ r %tmp.15 199 34 35 ];
+        invoke %tmp.9 %tmp.10(%tmp.13, %tmp.14, %tmp.15);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 200 8 ]
+        %tmp.16 = lgetv %dc;
+        symbol [ dc %tmp.16 200 8 10 ];
+        symbol [ fillCircle %tmp.17 200 11 21 ];
+        %tmp.17 = getv function %tmp.16 :fillCircle;
+        %tmp.18 = lgetv %cx;
+        symbol [ cx %tmp.18 200 22 24 ];
+        %tmp.19 = lgetv %r.1;
+        symbol [ r %tmp.19 200 27 28 ];
+        %tmp.20 = add %tmp.18 %tmp.19;
+        %tmp.21 = lgetv %cy;
+        symbol [ cy %tmp.21 200 30 32 ];
+        %tmp.22 = lgetv %r.1;
+        symbol [ r %tmp.22 200 34 35 ];
+        invoke %tmp.16 %tmp.17(%tmp.20, %tmp.21, %tmp.22);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 201 8 ]
+        %tmp.23 = lgetv %dc;
+        symbol [ dc %tmp.23 201 8 10 ];
+        symbol [ fillPolygon %tmp.24 201 11 22 ];
+        %tmp.24 = getv function %tmp.23 :fillPolygon;
+        %tmp.25 = newa 3;
+        %tmp.26 = newa 2;
+        %tmp.27 = lgetv %cx;
+        symbol [ cx %tmp.27 201 25 27 ];
+        %tmp.28 = 2;
+        %tmp.29 = lgetv %r.1;
+        symbol [ r %tmp.29 201 34 35 ];
+        %tmp.30 = mul %tmp.28 %tmp.29;
+        %tmp.31 = sub %tmp.27 %tmp.30;
+        %tmp.32 = dup %tmp.26;
+        %tmp.33 = aputv %tmp.32 0 %tmp.31;
+        %tmp.34 = lgetv %cy;
+        symbol [ cy %tmp.34 201 37 39 ];
+        %tmp.35 = dup %tmp.33;
+        %tmp.36 = aputv %tmp.35 1 %tmp.34;
+        %tmp.37 = dup %tmp.25;
+        %tmp.38 = aputv %tmp.37 0 %tmp.36;
+        %tmp.39 = newa 2;
+        %tmp.40 = lgetv %cx;
+        symbol [ cx %tmp.40 201 43 45 ];
+        %tmp.41 = 2;
+        %tmp.42 = lgetv %r.1;
+        symbol [ r %tmp.42 201 52 53 ];
+        %tmp.43 = mul %tmp.41 %tmp.42;
+        %tmp.44 = add %tmp.40 %tmp.43;
+        %tmp.45 = dup %tmp.39;
+        %tmp.46 = aputv %tmp.45 0 %tmp.44;
+        %tmp.47 = lgetv %cy;
+        symbol [ cy %tmp.47 201 55 57 ];
+        %tmp.48 = dup %tmp.46;
+        %tmp.49 = aputv %tmp.48 1 %tmp.47;
+        %tmp.50 = dup %tmp.38;
+        %tmp.51 = aputv %tmp.50 1 %tmp.49;
+        %tmp.52 = newa 2;
+        %tmp.53 = lgetv %cx;
+        symbol [ cx %tmp.53 201 61 63 ];
+        %tmp.54 = dup %tmp.52;
+        %tmp.55 = aputv %tmp.54 0 %tmp.53;
+        %tmp.56 = lgetv %cy;
+        symbol [ cy %tmp.56 201 65 67 ];
+        %tmp.57 = 2;
+        %tmp.58 = lgetv %r.1;
+        symbol [ r %tmp.58 201 74 75 ];
+        %tmp.59 = mul %tmp.57 %tmp.58;
+        %tmp.60 = add %tmp.56 %tmp.59;
+        %tmp.61 = dup %tmp.55;
+        %tmp.62 = aputv %tmp.61 1 %tmp.60;
+        %tmp.63 = dup %tmp.51;
+        %tmp.64 = aputv %tmp.63 2 %tmp.62;
+        invoke %tmp.23 %tmp.24(%tmp.64);
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_196_37_202_4_stop:
+    }
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 204; @symbol_functiondef = [drawScrollbar,204,21,34]; @symbol_param<0> = [dc,204,35,37]; @symbol_param<0>_type<0> = [Dc,204,41,43]; @symbol_param<1> = [w,204,45,46]; @symbol_param<1>_type<0> = [Number,204,50,56]; @symbol_param<2> = [h,204,58,59]; @symbol_param<2>_type<0> = [Number,204,63,69]; ]
+    private
+    function drawScrollbar(dc as Dc, w as Number, h as Number) as Void {
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_204_79_213_4_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 205 8 ]
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_205_8_207_8_if_stmt:
+        symbol [ _maxScroll %tmp.2 205 12 22 ];
+        %tmp.2 = getv ? :_maxScroll;
+        %tmp.3 = 0;
+        %tmp.4 = lte %tmp.2 %tmp.3;
+        bf %tmp.4 @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_205_8_207_8_if_end;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_205_8_207_8_if_true:
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_205_29_207_8_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 206 12 ]
+        ret ?;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_205_29_207_8_stop:
+        goto @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_205_8_207_8_if_end;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_205_8_207_8_if_end:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 208 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_204_79_213_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_204_79_213_4_stop" ]
+        %contentH.1 = local;
+        symbol [ contentH %contentH.1 208 12 20 ];
+        %tmp.5 = lgetv %h;
+        symbol [ h %tmp.5 208 23 24 ];
+        symbol [ _maxScroll %tmp.7 208 27 37 ];
+        %tmp.7 = getv ? :_maxScroll;
+        %tmp.8 = add %tmp.5 %tmp.7;
+        lputv %contentH.1 %tmp.8;
+        symbol [ contentH %contentH.1 208 12 20 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 209 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_204_79_213_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_204_79_213_4_stop" ]
+        %thumbH.2 = local;
+        symbol [ thumbH %thumbH.2 209 12 18 ];
+        %tmp.9 = lgetv %h;
+        symbol [ h %tmp.9 209 22 23 ];
+        %tmp.10 = lgetv %h;
+        symbol [ h %tmp.10 209 26 27 ];
+        %tmp.11 = mul %tmp.9 %tmp.10;
+        %tmp.12 = lgetv %contentH.1;
+        symbol [ contentH %tmp.12 209 30 38 ];
+        %tmp.13 = div %tmp.11 %tmp.12;
+        symbol [ toNumber %tmp.14 209 40 48 ];
+        %tmp.14 = getv function %tmp.13 :toNumber;
+        %tmp.15 = invoke %tmp.13 %tmp.14();
+        lputv %thumbH.2 %tmp.15;
+        symbol [ thumbH %thumbH.2 209 12 18 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 210 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_204_79_213_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_204_79_213_4_stop" ]
+        %thumbY.3 = local;
+        symbol [ thumbY %thumbY.3 210 12 18 ];
+        symbol [ _scrollY %tmp.17 210 22 30 ];
+        %tmp.17 = getv ? :_scrollY;
+        %tmp.18 = lgetv %h;
+        symbol [ h %tmp.18 210 34 35 ];
+        %tmp.19 = lgetv %thumbH.2;
+        symbol [ thumbH %tmp.19 210 38 44 ];
+        %tmp.20 = sub %tmp.18 %tmp.19;
+        %tmp.21 = mul %tmp.17 %tmp.20;
+        symbol [ _maxScroll %tmp.23 210 48 58 ];
+        %tmp.23 = getv ? :_maxScroll;
+        %tmp.24 = div %tmp.21 %tmp.23;
+        symbol [ toNumber %tmp.25 210 60 68 ];
+        %tmp.25 = getv function %tmp.24 :toNumber;
+        %tmp.26 = invoke %tmp.24 %tmp.25();
+        lputv %thumbY.3 %tmp.26;
+        symbol [ thumbY %thumbY.3 210 12 18 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 211 8 ]
+        %tmp.27 = lgetv %dc;
+        symbol [ dc %tmp.27 211 8 10 ];
+        symbol [ setColor %tmp.28 211 11 19 ];
+        %tmp.28 = getv function %tmp.27 :setColor;
+        symbol [ Graphics %tmp.29 211 20 28 ];
+        %tmp.29 = getm $.Toybox.Graphics;
+        symbol [ COLOR_DK_GRAY %tmp.30 211 29 42 ];
+        %tmp.30 = getv %tmp.29 :COLOR_DK_GRAY;
+        symbol [ Graphics %tmp.31 211 44 52 ];
+        %tmp.31 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.32 211 53 70 ];
+        %tmp.32 = getv %tmp.31 :COLOR_TRANSPARENT;
+        invoke %tmp.27 %tmp.28(%tmp.30, %tmp.32);
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 212 8 ]
+        %tmp.33 = lgetv %dc;
+        symbol [ dc %tmp.33 212 8 10 ];
+        symbol [ fillRectangle %tmp.34 212 11 24 ];
+        %tmp.34 = getv function %tmp.33 :fillRectangle;
+        %tmp.35 = lgetv %w;
+        symbol [ w %tmp.35 212 25 26 ];
+        %tmp.36 = 5;
+        %tmp.37 = sub %tmp.35 %tmp.36;
+        %tmp.38 = lgetv %thumbY.3;
+        symbol [ thumbY %tmp.38 212 32 38 ];
+        %tmp.39 = 3;
+        %tmp.40 = lgetv %thumbH.2;
+        symbol [ thumbH %tmp.40 212 43 49 ];
+        invoke %tmp.33 %tmp.34(%tmp.37, %tmp.38, %tmp.39, %tmp.40);
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_204_79_213_4_stop:
+    }
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 216; @symbol_functiondef = [hitTest,216,13,20]; @symbol_param<0> = [x,216,21,22]; @symbol_param<0>_type<0> = [Number,216,26,32]; @symbol_param<1> = [y,216,34,35]; @symbol_param<1>_type<0> = [Number,216,39,45]; @symbol_return<0> = [Symbol,216,50,56]; ]
+    function hitTest(x as Number, y as Number) as Symbol or Null {
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_216_58_223_4_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 217 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_216_58_223_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_216_58_223_4_stop" ]
+        %cy.1 = local;
+        symbol [ cy %cy.1 217 12 14 ];
+        %tmp.1 = lgetv %y;
+        symbol [ y %tmp.1 217 17 18 ];
+        symbol [ _scrollY %tmp.3 217 21 29 ];
+        %tmp.3 = getv ? :_scrollY;
+        %tmp.4 = add %tmp.1 %tmp.3;
+        lputv %cy.1 %tmp.4;
+        symbol [ cy %cy.1 217 12 14 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 218 8 ]
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_218_8_218_62_if_stmt:
+        %tmp.5 = self;
+        symbol [ inCircle %tmp.6 218 12 20 ];
+        %tmp.6 = getv function %tmp.5 :inCircle;
+        %tmp.7 = lgetv %x;
+        symbol [ x %tmp.7 218 21 22 ];
+        %tmp.8 = lgetv %cy.1;
+        symbol [ cy %tmp.8 218 24 26 ];
+        symbol [ _winnerCircle %tmp.10 218 28 41 ];
+        %tmp.10 = getv ? :_winnerCircle;
+        %tmp.11 = invoke %tmp.5 %tmp.6(%tmp.7, %tmp.8, %tmp.10);
+        bf %tmp.11 @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_218_8_218_62_if_end;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_218_8_218_62_if_true:
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_218_44_218_62_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 218 46 ]
+        %tmp.13 = const :winner;
+        symbol [ winner %tmp.13 218 54 60 const ];
+        ret %tmp.13;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_218_44_218_62_stop:
+        goto @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_218_8_218_62_if_end;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_218_8_218_62_if_end:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 219 8 ]
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_219_8_219_60_if_stmt:
+        %tmp.14 = self;
+        symbol [ inCircle %tmp.15 219 12 20 ];
+        %tmp.15 = getv function %tmp.14 :inCircle;
+        %tmp.16 = lgetv %x;
+        symbol [ x %tmp.16 219 21 22 ];
+        %tmp.17 = lgetv %cy.1;
+        symbol [ cy %tmp.17 219 24 26 ];
+        symbol [ _errorCircle %tmp.19 219 28 40 ];
+        %tmp.19 = getv ? :_errorCircle;
+        %tmp.20 = invoke %tmp.14 %tmp.15(%tmp.16, %tmp.17, %tmp.19);
+        bf %tmp.20 @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_219_8_219_60_if_end;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_219_8_219_60_if_true:
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_219_43_219_60_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 219 45 ]
+        %tmp.22 = const :error;
+        symbol [ error %tmp.22 219 53 58 const ];
+        ret %tmp.22;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_219_43_219_60_stop:
+        goto @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_219_8_219_60_if_end;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_219_8_219_60_if_end:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 220 8 ]
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_220_8_220_56_if_stmt:
+        %tmp.23 = self;
+        symbol [ inCircle %tmp.24 220 12 20 ];
+        %tmp.24 = getv function %tmp.23 :inCircle;
+        %tmp.25 = lgetv %x;
+        symbol [ x %tmp.25 220 21 22 ];
+        %tmp.26 = lgetv %cy.1;
+        symbol [ cy %tmp.26 220 24 26 ];
+        symbol [ _wonCircle %tmp.28 220 28 38 ];
+        %tmp.28 = getv ? :_wonCircle;
+        %tmp.29 = invoke %tmp.23 %tmp.24(%tmp.25, %tmp.26, %tmp.28);
+        bf %tmp.29 @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_220_8_220_56_if_end;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_220_8_220_56_if_true:
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_220_41_220_56_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 220 43 ]
+        %tmp.31 = const :won;
+        symbol [ won %tmp.31 220 51 54 const ];
+        ret %tmp.31;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_220_41_220_56_stop:
+        goto @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_220_8_220_56_if_end;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_220_8_220_56_if_end:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 221 8 ]
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_221_8_221_58_if_stmt:
+        %tmp.32 = self;
+        symbol [ inCircle %tmp.33 221 12 20 ];
+        %tmp.33 = getv function %tmp.32 :inCircle;
+        %tmp.34 = lgetv %x;
+        symbol [ x %tmp.34 221 21 22 ];
+        %tmp.35 = lgetv %cy.1;
+        symbol [ cy %tmp.35 221 24 26 ];
+        symbol [ _lostCircle %tmp.37 221 28 39 ];
+        %tmp.37 = getv ? :_lostCircle;
+        %tmp.38 = invoke %tmp.32 %tmp.33(%tmp.34, %tmp.35, %tmp.37);
+        bf %tmp.38 @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_221_8_221_58_if_end;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_221_8_221_58_if_true:
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_221_42_221_58_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 221 44 ]
+        %tmp.40 = const :lost;
+        symbol [ lost %tmp.40 221 52 56 const ];
+        ret %tmp.40;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_221_42_221_58_stop:
+        goto @_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_221_8_221_58_if_end;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_221_8_221_58_if_end:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 222 8 ]
+        %tmp.41 = null;
+        ret %tmp.41;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_216_58_223_4_stop:
+    }
+    [ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 225; @symbol_functiondef = [inCircle,225,21,29]; @symbol_param<0> = [x,225,30,31]; @symbol_param<0>_type<0> = [Number,225,35,41]; @symbol_param<1> = [y,225,43,44]; @symbol_param<1>_type<0> = [Number,225,48,54]; @symbol_param<2> = [c,225,56,57]; @symbol_param<2>_type<0> = [Array,225,61,66]; @symbol_return<0> = [Boolean,225,71,78]; ]
+    private
+    function inCircle(x as Number, y as Number, c as Array) as Boolean {
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_225_79_229_4_start:
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 226 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_225_79_229_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_225_79_229_4_stop" ]
+        %dx.1 = local;
+        symbol [ dx %dx.1 226 12 14 ];
+        %tmp.1 = lgetv %x;
+        symbol [ x %tmp.1 226 17 18 ];
+        %tmp.2 = lgetv %c;
+        symbol [ c %tmp.2 226 21 22 ];
+        %tmp.3 = 0;
+        %tmp.4 = agetv %tmp.2 %tmp.3;
+        %tmp.5 = sub %tmp.1 %tmp.4;
+        lputv %dx.1 %tmp.5;
+        symbol [ dx %dx.1 226 12 14 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 227 8 ]
+        [ "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_225_79_229_4_start" "_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_225_79_229_4_stop" ]
+        %dy.2 = local;
+        symbol [ dy %dy.2 227 12 14 ];
+        %tmp.6 = lgetv %y;
+        symbol [ y %tmp.6 227 17 18 ];
+        %tmp.7 = lgetv %c;
+        symbol [ c %tmp.7 227 21 22 ];
+        %tmp.8 = 1;
+        %tmp.9 = agetv %tmp.7 %tmp.8;
+        %tmp.10 = sub %tmp.6 %tmp.9;
+        lputv %dy.2 %tmp.10;
+        symbol [ dy %dy.2 227 12 14 ];
+[ "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" 228 8 ]
+        %tmp.11 = lgetv %dx.1;
+        symbol [ dx %tmp.11 228 15 17 ];
+        %tmp.12 = lgetv %dx.1;
+        symbol [ dx %tmp.12 228 20 22 ];
+        %tmp.13 = mul %tmp.11 %tmp.12;
+        %tmp.14 = lgetv %dy.2;
+        symbol [ dy %tmp.14 228 25 27 ];
+        %tmp.15 = lgetv %dy.2;
+        symbol [ dy %tmp.15 228 30 32 ];
+        %tmp.16 = mul %tmp.14 %tmp.15;
+        %tmp.17 = add %tmp.13 %tmp.16;
+        %tmp.18 = lgetv %c;
+        symbol [ c %tmp.18 228 36 37 ];
+        %tmp.19 = 2;
+        %tmp.20 = agetv %tmp.18 %tmp.19;
+        %tmp.21 = lgetv %c;
+        symbol [ c %tmp.21 228 43 44 ];
+        %tmp.22 = 2;
+        %tmp.23 = agetv %tmp.21 %tmp.22;
+        %tmp.24 = mul %tmp.20 %tmp.23;
+        %tmp.25 = lte %tmp.17 %tmp.24;
+        ret %tmp.25;
+_Users_rafaelramos_StudioProjects_PadelStats_source_SessionView_mc_225_79_229_4_stop:
+    }
+}
+[ @file = "/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc"; @line = 1; ]
+<init> {
+}

@@ -1,0 +1,860 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="/Users/rafaelramos/StudioProjects/PadelStats/manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="1" lineNum="62" parent="globals/SessionsListDelegate" pc="268435460" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/PadelStatsApp.mc" id="2" lineNum="29" parent="globals" pc="268435472" symbol="getApp"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/PadelStatsApp.mc" id="2" lineNum="30" parent="globals" pc="268435482" symbol="getApp"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/bin/gen/006-B4426-00/source/Rez.mcgen" id="3" lineNum="7" parent="globals/Rez" pc="268435493" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="4" lineNum="11" parent="globals/SessionView" pc="268435513" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/MainMenuDelegate.mc" id="5" lineNum="5" parent="globals/MainMenuDelegate" pc="268435525" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="6" lineNum="5" parent="globals/SessionDelegate" pc="268435537" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="7" lineNum="79" parent="globals/EndMenuDelegate" pc="268435549" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="8" lineNum="68" parent="globals/SummaryDelegate" pc="268435561" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="9" lineNum="105" parent="globals/DiscardConfirmationDelegate" pc="268435573" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="10" lineNum="8" parent="globals/SummaryView" pc="268435585" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/PadelStatsApp.mc" id="11" lineNum="5" parent="globals/PadelStatsApp" pc="268435597" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="12" lineNum="64" parent="globals/SessionsListDelegate" pc="268435609" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="12" lineNum="65" parent="globals/SessionsListDelegate" pc="268435611" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="13" lineNum="68" parent="globals/SessionsListDelegate" pc="268435624" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="13" lineNum="69" parent="globals/SessionsListDelegate" pc="268435627" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="13" lineNum="70" parent="globals/SessionsListDelegate" pc="268435636" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="13" lineNum="71" parent="globals/SessionsListDelegate" pc="268435652" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="13" lineNum="73" parent="globals/SessionsListDelegate" pc="268435656" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="13" lineNum="74" parent="globals/SessionsListDelegate" pc="268435660" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="13" lineNum="75" parent="globals/SessionsListDelegate" pc="268435672" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="13" lineNum="76" parent="globals/SessionsListDelegate" pc="268435692" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="14" lineNum="95" parent="globals/SessionView" pc="268435752" symbol="onTick"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="14" lineNum="96" parent="globals/SessionView" pc="268435754" symbol="onTick"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="15" lineNum="91" parent="globals/SessionView" pc="268435766" symbol="onSensor"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="15" lineNum="92" parent="globals/SessionView" pc="268435768" symbol="onSensor"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="16" lineNum="225" parent="globals/SessionView" pc="268435782" symbol="&lt;globals/SessionView/&lt;&gt;inCircle&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="16" lineNum="226" parent="globals/SessionView" pc="268435785" symbol="&lt;globals/SessionView/&lt;&gt;inCircle&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="16" lineNum="227" parent="globals/SessionView" pc="268435794" symbol="&lt;globals/SessionView/&lt;&gt;inCircle&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="16" lineNum="228" parent="globals/SessionView" pc="268435804" symbol="&lt;globals/SessionView/&lt;&gt;inCircle&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="17" lineNum="195" parent="globals/SessionView" pc="268435828" symbol="&lt;globals/SessionView/&lt;&gt;drawHeart&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="17" lineNum="197" parent="globals/SessionView" pc="268435831" symbol="&lt;globals/SessionView/&lt;&gt;drawHeart&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="17" lineNum="198" parent="globals/SessionView" pc="268435838" symbol="&lt;globals/SessionView/&lt;&gt;drawHeart&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="17" lineNum="199" parent="globals/SessionView" pc="268435852" symbol="&lt;globals/SessionView/&lt;&gt;drawHeart&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="17" lineNum="200" parent="globals/SessionView" pc="268435871" symbol="&lt;globals/SessionView/&lt;&gt;drawHeart&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="17" lineNum="201" parent="globals/SessionView" pc="268435890" symbol="&lt;globals/SessionView/&lt;&gt;drawHeart&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="18" lineNum="106" parent="globals/SessionView" pc="268435974" symbol="dragTo"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="18" lineNum="107" parent="globals/SessionView" pc="268435977" symbol="dragTo"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="18" lineNum="108" parent="globals/SessionView" pc="268435993" symbol="dragTo"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="18" lineNum="108" parent="globals/SessionView" pc="268436000" symbol="dragTo"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="18" lineNum="109" parent="globals/SessionView" pc="268436006" symbol="dragTo"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="18" lineNum="109" parent="globals/SessionView" pc="268436017" symbol="dragTo"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="18" lineNum="110" parent="globals/SessionView" pc="268436027" symbol="dragTo"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="18" lineNum="111" parent="globals/SessionView" pc="268436036" symbol="dragTo"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="19" lineNum="82" parent="globals/SessionView" pc="268436048" symbol="onHide"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="19" lineNum="83" parent="globals/SessionView" pc="268436050" symbol="onHide"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="19" lineNum="84" parent="globals/SessionView" pc="268436059" symbol="onHide"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="19" lineNum="85" parent="globals/SessionView" pc="268436071" symbol="onHide"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="19" lineNum="87" parent="globals/SessionView" pc="268436082" symbol="onHide"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="19" lineNum="88" parent="globals/SessionView" pc="268436096" symbol="onHide"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="20" lineNum="146" parent="globals/SessionView" pc="268436112" symbol="&lt;globals/SessionView/&lt;&gt;setsToString&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="20" lineNum="147" parent="globals/SessionView" pc="268436115" symbol="&lt;globals/SessionView/&lt;&gt;setsToString&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="20" lineNum="148" parent="globals/SessionView" pc="268436122" symbol="&lt;globals/SessionView/&lt;&gt;setsToString&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="20" lineNum="149" parent="globals/SessionView" pc="268436138" symbol="&lt;globals/SessionView/&lt;&gt;setsToString&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="20" lineNum="149" parent="globals/SessionView" pc="268436145" symbol="&lt;globals/SessionView/&lt;&gt;setsToString&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="20" lineNum="150" parent="globals/SessionView" pc="268436158" symbol="&lt;globals/SessionView/&lt;&gt;setsToString&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="20" lineNum="152" parent="globals/SessionView" pc="268436215" symbol="&lt;globals/SessionView/&lt;&gt;setsToString&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="21" lineNum="74" parent="globals/SessionView" pc="268436218" symbol="onShow"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="21" lineNum="75" parent="globals/SessionView" pc="268436220" symbol="onShow"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="21" lineNum="76" parent="globals/SessionView" pc="268436249" symbol="onShow"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="21" lineNum="78" parent="globals/SessionView" pc="268436280" symbol="onShow"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="21" lineNum="79" parent="globals/SessionView" pc="268436298" symbol="onShow"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="22" lineNum="204" parent="globals/SessionView" pc="268436325" symbol="&lt;globals/SessionView/&lt;&gt;drawScrollbar&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="22" lineNum="205" parent="globals/SessionView" pc="268436328" symbol="&lt;globals/SessionView/&lt;&gt;drawScrollbar&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="22" lineNum="206" parent="globals/SessionView" pc="268436338" symbol="&lt;globals/SessionView/&lt;&gt;drawScrollbar&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="22" lineNum="208" parent="globals/SessionView" pc="268436342" symbol="&lt;globals/SessionView/&lt;&gt;drawScrollbar&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="22" lineNum="209" parent="globals/SessionView" pc="268436352" symbol="&lt;globals/SessionView/&lt;&gt;drawScrollbar&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="22" lineNum="210" parent="globals/SessionView" pc="268436368" symbol="&lt;globals/SessionView/&lt;&gt;drawScrollbar&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="22" lineNum="211" parent="globals/SessionView" pc="268436393" symbol="&lt;globals/SessionView/&lt;&gt;drawScrollbar&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="22" lineNum="212" parent="globals/SessionView" pc="268436409" symbol="&lt;globals/SessionView/&lt;&gt;drawScrollbar&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="23" lineNum="157" parent="globals/SessionView" pc="268436431" symbol="&lt;globals/SessionView/&lt;&gt;drawCircleButton&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="23" lineNum="159" parent="globals/SessionView" pc="268436434" symbol="&lt;globals/SessionView/&lt;&gt;drawCircleButton&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="23" lineNum="160" parent="globals/SessionView" pc="268436440" symbol="&lt;globals/SessionView/&lt;&gt;drawCircleButton&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="23" lineNum="161" parent="globals/SessionView" pc="268436453" symbol="&lt;globals/SessionView/&lt;&gt;drawCircleButton&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="23" lineNum="163" parent="globals/SessionView" pc="268436460" symbol="&lt;globals/SessionView/&lt;&gt;drawCircleButton&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="23" lineNum="164" parent="globals/SessionView" pc="268436474" symbol="&lt;globals/SessionView/&lt;&gt;drawCircleButton&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="23" lineNum="165" parent="globals/SessionView" pc="268436486" symbol="&lt;globals/SessionView/&lt;&gt;drawCircleButton&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="23" lineNum="166" parent="globals/SessionView" pc="268436502" symbol="&lt;globals/SessionView/&lt;&gt;drawCircleButton&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="23" lineNum="168" parent="globals/SessionView" pc="268436514" symbol="&lt;globals/SessionView/&lt;&gt;drawCircleButton&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="23" lineNum="169" parent="globals/SessionView" pc="268436531" symbol="&lt;globals/SessionView/&lt;&gt;drawCircleButton&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="23" lineNum="171" parent="globals/SessionView" pc="268436566" symbol="&lt;globals/SessionView/&lt;&gt;drawCircleButton&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="24" lineNum="216" parent="globals/SessionView" pc="268436607" symbol="hitTest"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="24" lineNum="217" parent="globals/SessionView" pc="268436610" symbol="hitTest"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="24" lineNum="218" parent="globals/SessionView" pc="268436620" symbol="hitTest"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="24" lineNum="218" parent="globals/SessionView" pc="268436640" symbol="hitTest"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="24" lineNum="219" parent="globals/SessionView" pc="268436649" symbol="hitTest"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="24" lineNum="219" parent="globals/SessionView" pc="268436669" symbol="hitTest"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="24" lineNum="220" parent="globals/SessionView" pc="268436678" symbol="hitTest"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="24" lineNum="220" parent="globals/SessionView" pc="268436698" symbol="hitTest"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="24" lineNum="221" parent="globals/SessionView" pc="268436707" symbol="hitTest"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="24" lineNum="221" parent="globals/SessionView" pc="268436727" symbol="hitTest"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="24" lineNum="222" parent="globals/SessionView" pc="268436736" symbol="hitTest"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="38" parent="globals/SessionView" pc="268436738" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="39" parent="globals/SessionView" pc="268436741" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="40" parent="globals/SessionView" pc="268436753" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="42" parent="globals/SessionView" pc="268436762" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="43" parent="globals/SessionView" pc="268436774" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="44" parent="globals/SessionView" pc="268436782" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="46" parent="globals/SessionView" pc="268436790" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="47" parent="globals/SessionView" pc="268436806" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="48" parent="globals/SessionView" pc="268436822" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="49" parent="globals/SessionView" pc="268436838" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="50" parent="globals/SessionView" pc="268436854" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="52" parent="globals/SessionView" pc="268436870" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="53" parent="globals/SessionView" pc="268436891" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="55" parent="globals/SessionView" pc="268436912" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="56" parent="globals/SessionView" pc="268436937" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="57" parent="globals/SessionView" pc="268436950" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="59" parent="globals/SessionView" pc="268436963" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="60" parent="globals/SessionView" pc="268436992" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="61" parent="globals/SessionView" pc="268437018" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="62" parent="globals/SessionView" pc="268437044" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="63" parent="globals/SessionView" pc="268437070" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="65" parent="globals/SessionView" pc="268437096" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="66" parent="globals/SessionView" pc="268437118" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="68" parent="globals/SessionView" pc="268437142" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="69" parent="globals/SessionView" pc="268437150" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="70" parent="globals/SessionView" pc="268437158" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="25" lineNum="71" parent="globals/SessionView" pc="268437166" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="26" lineNum="101" parent="globals/SessionView" pc="268437175" symbol="beginDrag"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="26" lineNum="102" parent="globals/SessionView" pc="268437177" symbol="beginDrag"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="26" lineNum="103" parent="globals/SessionView" pc="268437186" symbol="beginDrag"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="27" lineNum="116" parent="globals/SessionView" pc="268437199" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="27" lineNum="117" parent="globals/SessionView" pc="268437202" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="27" lineNum="118" parent="globals/SessionView" pc="268437211" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="27" lineNum="120" parent="globals/SessionView" pc="268437220" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="27" lineNum="121" parent="globals/SessionView" pc="268437236" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="27" lineNum="124" parent="globals/SessionView" pc="268437244" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="27" lineNum="125" parent="globals/SessionView" pc="268437257" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="27" lineNum="126" parent="globals/SessionView" pc="268437309" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="27" lineNum="127" parent="globals/SessionView" pc="268437326" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="27" lineNum="131" parent="globals/SessionView" pc="268437358" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="27" lineNum="132" parent="globals/SessionView" pc="268437379" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="27" lineNum="133" parent="globals/SessionView" pc="268437396" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="27" lineNum="137" parent="globals/SessionView" pc="268437446" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="27" lineNum="138" parent="globals/SessionView" pc="268437462" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="27" lineNum="139" parent="globals/SessionView" pc="268437497" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="27" lineNum="140" parent="globals/SessionView" pc="268437533" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="27" lineNum="141" parent="globals/SessionView" pc="268437568" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="27" lineNum="143" parent="globals/SessionView" pc="268437604" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="28" lineNum="176" parent="globals/SessionView" pc="268437620" symbol="&lt;globals/SessionView/&lt;&gt;drawBpmCircle&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="28" lineNum="177" parent="globals/SessionView" pc="268437623" symbol="&lt;globals/SessionView/&lt;&gt;drawBpmCircle&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="28" lineNum="178" parent="globals/SessionView" pc="268437629" symbol="&lt;globals/SessionView/&lt;&gt;drawBpmCircle&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="28" lineNum="179" parent="globals/SessionView" pc="268437642" symbol="&lt;globals/SessionView/&lt;&gt;drawBpmCircle&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="28" lineNum="181" parent="globals/SessionView" pc="268437649" symbol="&lt;globals/SessionView/&lt;&gt;drawBpmCircle&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="28" lineNum="182" parent="globals/SessionView" pc="268437666" symbol="&lt;globals/SessionView/&lt;&gt;drawBpmCircle&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="28" lineNum="183" parent="globals/SessionView" pc="268437678" symbol="&lt;globals/SessionView/&lt;&gt;drawBpmCircle&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="28" lineNum="184" parent="globals/SessionView" pc="268437694" symbol="&lt;globals/SessionView/&lt;&gt;drawBpmCircle&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="28" lineNum="186" parent="globals/SessionView" pc="268437706" symbol="&lt;globals/SessionView/&lt;&gt;drawBpmCircle&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="28" lineNum="187" parent="globals/SessionView" pc="268437736" symbol="&lt;globals/SessionView/&lt;&gt;drawBpmCircle&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="28" lineNum="188" parent="globals/SessionView" pc="268437753" symbol="&lt;globals/SessionView/&lt;&gt;drawBpmCircle&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionView.mc" id="28" lineNum="190" parent="globals/SessionView" pc="268437788" symbol="&lt;globals/SessionView/&lt;&gt;drawBpmCircle&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/MainMenuDelegate.mc" id="29" lineNum="7" parent="globals/MainMenuDelegate" pc="268437838" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/MainMenuDelegate.mc" id="29" lineNum="8" parent="globals/MainMenuDelegate" pc="268437840" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/MainMenuDelegate.mc" id="30" lineNum="11" parent="globals/MainMenuDelegate" pc="268437853" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/MainMenuDelegate.mc" id="30" lineNum="12" parent="globals/MainMenuDelegate" pc="268437856" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/MainMenuDelegate.mc" id="30" lineNum="13" parent="globals/MainMenuDelegate" pc="268437872" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/MainMenuDelegate.mc" id="30" lineNum="14" parent="globals/MainMenuDelegate" pc="268437892" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/MainMenuDelegate.mc" id="30" lineNum="15" parent="globals/MainMenuDelegate" pc="268437914" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/MainMenuDelegate.mc" id="30" lineNum="16" parent="globals/MainMenuDelegate" pc="268437956" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/MainMenuDelegate.mc" id="30" lineNum="17" parent="globals/MainMenuDelegate" pc="268437972" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="31" lineNum="40" parent="globals/SessionsList" pc="268438019" symbol="dateLabel"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="31" lineNum="41" parent="globals/SessionsList" pc="268438030" symbol="dateLabel"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="31" lineNum="42" parent="globals/SessionsList" pc="268438069" symbol="dateLabel"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="32" lineNum="51" parent="globals/SessionsList" pc="268438188" symbol="setsLabel"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="32" lineNum="52" parent="globals/SessionsList" pc="268438199" symbol="setsLabel"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="32" lineNum="53" parent="globals/SessionsList" pc="268438206" symbol="setsLabel"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="32" lineNum="54" parent="globals/SessionsList" pc="268438222" symbol="setsLabel"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="32" lineNum="54" parent="globals/SessionsList" pc="268438229" symbol="setsLabel"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="32" lineNum="55" parent="globals/SessionsList" pc="268438242" symbol="setsLabel"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="32" lineNum="57" parent="globals/SessionsList" pc="268438299" symbol="setsLabel"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="33" lineNum="18" parent="globals/SessionsList" pc="268438302" symbol="buildMenu"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="33" lineNum="19" parent="globals/SessionsList" pc="268438313" symbol="buildMenu"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="33" lineNum="20" parent="globals/SessionsList" pc="268438379" symbol="buildMenu"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="33" lineNum="22" parent="globals/SessionsList" pc="268438387" symbol="buildMenu"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="33" lineNum="23" parent="globals/SessionsList" pc="268438399" symbol="buildMenu"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="33" lineNum="25" parent="globals/SessionsList" pc="268438465" symbol="buildMenu"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="33" lineNum="29" parent="globals/SessionsList" pc="268438471" symbol="buildMenu"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="33" lineNum="30" parent="globals/SessionsList" pc="268438490" symbol="buildMenu"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="33" lineNum="31" parent="globals/SessionsList" pc="268438497" symbol="buildMenu"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="33" lineNum="37" parent="globals/SessionsList" pc="268438574" symbol="buildMenu"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="34" lineNum="10" parent="globals/SessionsList" pc="268438577" symbol="loadSessions"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="34" lineNum="11" parent="globals/SessionsList" pc="268438588" symbol="loadSessions"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="34" lineNum="12" parent="globals/SessionsList" pc="268438607" symbol="loadSessions"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="34" lineNum="13" parent="globals/SessionsList" pc="268438623" symbol="loadSessions"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionsListDelegate.mc" id="34" lineNum="15" parent="globals/SessionsList" pc="268438629" symbol="loadSessions"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="35" lineNum="61" parent="globals/SessionDelegate" pc="268438632" symbol="onBack"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="35" lineNum="62" parent="globals/SessionDelegate" pc="268438634" symbol="onBack"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="35" lineNum="63" parent="globals/SessionDelegate" pc="268438641" symbol="onBack"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="36" lineNum="66" parent="globals/SessionDelegate" pc="268438643" symbol="&lt;globals/SessionDelegate/&lt;&gt;openEndMenu&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="36" lineNum="67" parent="globals/SessionDelegate" pc="268438646" symbol="&lt;globals/SessionDelegate/&lt;&gt;openEndMenu&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="36" lineNum="68" parent="globals/SessionDelegate" pc="268438712" symbol="&lt;globals/SessionDelegate/&lt;&gt;openEndMenu&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="36" lineNum="70" parent="globals/SessionDelegate" pc="268438782" symbol="&lt;globals/SessionDelegate/&lt;&gt;openEndMenu&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="36" lineNum="72" parent="globals/SessionDelegate" pc="268438852" symbol="&lt;globals/SessionDelegate/&lt;&gt;openEndMenu&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="36" lineNum="74" parent="globals/SessionDelegate" pc="268438922" symbol="&lt;globals/SessionDelegate/&lt;&gt;openEndMenu&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="37" lineNum="10" parent="globals/SessionDelegate" pc="268438963" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="37" lineNum="11" parent="globals/SessionDelegate" pc="268438965" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="37" lineNum="12" parent="globals/SessionDelegate" pc="268438977" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="37" lineNum="13" parent="globals/SessionDelegate" pc="268438986" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="38" lineNum="16" parent="globals/SessionDelegate" pc="268438996" symbol="onTap"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="38" lineNum="17" parent="globals/SessionDelegate" pc="268438999" symbol="onTap"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="38" lineNum="18" parent="globals/SessionDelegate" pc="268439008" symbol="onTap"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="38" lineNum="19" parent="globals/SessionDelegate" pc="268439032" symbol="onTap"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="38" lineNum="20" parent="globals/SessionDelegate" pc="268439043" symbol="onTap"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="38" lineNum="21" parent="globals/SessionDelegate" pc="268439058" symbol="onTap"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="38" lineNum="22" parent="globals/SessionDelegate" pc="268439069" symbol="onTap"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="38" lineNum="23" parent="globals/SessionDelegate" pc="268439084" symbol="onTap"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="38" lineNum="24" parent="globals/SessionDelegate" pc="268439095" symbol="onTap"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="38" lineNum="25" parent="globals/SessionDelegate" pc="268439110" symbol="onTap"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="38" lineNum="26" parent="globals/SessionDelegate" pc="268439121" symbol="onTap"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="38" lineNum="30" parent="globals/SessionDelegate" pc="268439136" symbol="onTap"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="38" lineNum="32" parent="globals/SessionDelegate" pc="268439138" symbol="onTap"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="38" lineNum="33" parent="globals/SessionDelegate" pc="268439149" symbol="onTap"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="39" lineNum="37" parent="globals/SessionDelegate" pc="268439151" symbol="onDrag"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="39" lineNum="38" parent="globals/SessionDelegate" pc="268439154" symbol="onDrag"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="39" lineNum="39" parent="globals/SessionDelegate" pc="268439163" symbol="onDrag"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="39" lineNum="40" parent="globals/SessionDelegate" pc="268439175" symbol="onDrag"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="39" lineNum="41" parent="globals/SessionDelegate" pc="268439197" symbol="onDrag"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="39" lineNum="42" parent="globals/SessionDelegate" pc="268439210" symbol="onDrag"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="39" lineNum="44" parent="globals/SessionDelegate" pc="268439232" symbol="onDrag"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="40" lineNum="51" parent="globals/SessionDelegate" pc="268439234" symbol="onKey"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="40" lineNum="52" parent="globals/SessionDelegate" pc="268439236" symbol="onKey"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="40" lineNum="53" parent="globals/SessionDelegate" pc="268439249" symbol="onKey"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="40" lineNum="54" parent="globals/SessionDelegate" pc="268439256" symbol="onKey"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="40" lineNum="56" parent="globals/SessionDelegate" pc="268439261" symbol="onKey"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="41" lineNum="83" parent="globals/EndMenuDelegate" pc="268439263" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="41" lineNum="84" parent="globals/EndMenuDelegate" pc="268439265" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="41" lineNum="85" parent="globals/EndMenuDelegate" pc="268439277" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="42" lineNum="88" parent="globals/EndMenuDelegate" pc="268439287" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="42" lineNum="89" parent="globals/EndMenuDelegate" pc="268439290" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="42" lineNum="90" parent="globals/EndMenuDelegate" pc="268439306" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="42" lineNum="91" parent="globals/EndMenuDelegate" pc="268439319" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="42" lineNum="92" parent="globals/EndMenuDelegate" pc="268439333" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="42" lineNum="93" parent="globals/EndMenuDelegate" pc="268439389" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="42" lineNum="94" parent="globals/EndMenuDelegate" pc="268439405" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="42" lineNum="95" parent="globals/EndMenuDelegate" pc="268439417" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="42" lineNum="96" parent="globals/EndMenuDelegate" pc="268439432" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="42" lineNum="97" parent="globals/EndMenuDelegate" pc="268439446" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="42" lineNum="98" parent="globals/EndMenuDelegate" pc="268439462" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="42" lineNum="99" parent="globals/EndMenuDelegate" pc="268439517" symbol="onSelect"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="43" lineNum="43" parent="globals/SessionModel" pc="268439556" symbol="addError"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="43" lineNum="44" parent="globals/SessionModel" pc="268439558" symbol="addError"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="44" lineNum="65" parent="globals/SessionModel" pc="268439574" symbol="checkSetClose"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="44" lineNum="66" parent="globals/SessionModel" pc="268439576" symbol="checkSetClose"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="44" lineNum="67" parent="globals/SessionModel" pc="268439597" symbol="checkSetClose"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="45" lineNum="52" parent="globals/SessionModel" pc="268439608" symbol="lostGame"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="45" lineNum="53" parent="globals/SessionModel" pc="268439610" symbol="lostGame"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="45" lineNum="54" parent="globals/SessionModel" pc="268439625" symbol="lostGame"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="46" lineNum="39" parent="globals/SessionModel" pc="268439633" symbol="addWinner"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="46" lineNum="40" parent="globals/SessionModel" pc="268439635" symbol="addWinner"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="47" lineNum="86" parent="globals/SessionModel" pc="268439651" symbol="elapsedSetSeconds"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="47" lineNum="87" parent="globals/SessionModel" pc="268439653" symbol="elapsedSetSeconds"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="48" lineNum="108" parent="globals/SessionModel" pc="268439674" symbol="save"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="48" lineNum="109" parent="globals/SessionModel" pc="268439677" symbol="save"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="48" lineNum="110" parent="globals/SessionModel" pc="268439685" symbol="save"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="48" lineNum="111" parent="globals/SessionModel" pc="268439704" symbol="save"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="48" lineNum="112" parent="globals/SessionModel" pc="268439720" symbol="save"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="48" lineNum="114" parent="globals/SessionModel" pc="268439727" symbol="save"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="48" lineNum="115" parent="globals/SessionModel" pc="268439739" symbol="save"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="48" lineNum="116" parent="globals/SessionModel" pc="268439759" symbol="save"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="49" lineNum="73" parent="globals/SessionModel" pc="268439762" symbol="closeSet"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="49" lineNum="74" parent="globals/SessionModel" pc="268439764" symbol="closeSet"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="49" lineNum="75" parent="globals/SessionModel" pc="268439782" symbol="closeSet"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="49" lineNum="76" parent="globals/SessionModel" pc="268439800" symbol="closeSet"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="49" lineNum="78" parent="globals/SessionModel" pc="268439834" symbol="closeSet"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="49" lineNum="79" parent="globals/SessionModel" pc="268439842" symbol="closeSet"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="49" lineNum="80" parent="globals/SessionModel" pc="268439850" symbol="closeSet"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="49" lineNum="81" parent="globals/SessionModel" pc="268439858" symbol="closeSet"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="49" lineNum="82" parent="globals/SessionModel" pc="268439866" symbol="closeSet"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="50" lineNum="59" parent="globals/SessionModel" pc="268439884" symbol="isSetOver"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="50" lineNum="60" parent="globals/SessionModel" pc="268439887" symbol="isSetOver"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="50" lineNum="61" parent="globals/SessionModel" pc="268439904" symbol="isSetOver"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="50" lineNum="62" parent="globals/SessionModel" pc="268439921" symbol="isSetOver"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="51" lineNum="47" parent="globals/SessionModel" pc="268439952" symbol="wonGame"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="51" lineNum="48" parent="globals/SessionModel" pc="268439954" symbol="wonGame"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="51" lineNum="49" parent="globals/SessionModel" pc="268439969" symbol="wonGame"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="52" lineNum="92" parent="globals/SessionModel" pc="268439977" symbol="buildRecord"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="52" lineNum="93" parent="globals/SessionModel" pc="268439980" symbol="buildRecord"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="52" lineNum="94" parent="globals/SessionModel" pc="268439984" symbol="buildRecord"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="52" lineNum="95" parent="globals/SessionModel" pc="268440004" symbol="buildRecord"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="52" lineNum="97" parent="globals/SessionModel" pc="268440032" symbol="buildRecord"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="52" lineNum="99" parent="globals/SessionModel" pc="268440062" symbol="buildRecord"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="53" lineNum="28" parent="globals/SessionModel" pc="268440132" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="53" lineNum="29" parent="globals/SessionModel" pc="268440134" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="53" lineNum="30" parent="globals/SessionModel" pc="268440142" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="53" lineNum="31" parent="globals/SessionModel" pc="268440150" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="53" lineNum="32" parent="globals/SessionModel" pc="268440158" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="53" lineNum="33" parent="globals/SessionModel" pc="268440166" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="53" lineNum="34" parent="globals/SessionModel" pc="268440174" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="53" lineNum="35" parent="globals/SessionModel" pc="268440182" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionModel.mc" id="53" lineNum="36" parent="globals/SessionModel" pc="268440191" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="54" lineNum="69" parent="globals/SummaryDelegate" pc="268440209" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="54" lineNum="70" parent="globals/SummaryDelegate" pc="268440211" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="55" lineNum="111" parent="globals/DiscardConfirmationDelegate" pc="268440224" symbol="onResponse"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="55" lineNum="112" parent="globals/DiscardConfirmationDelegate" pc="268440226" symbol="onResponse"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="55" lineNum="116" parent="globals/DiscardConfirmationDelegate" pc="268440234" symbol="onResponse"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="55" lineNum="117" parent="globals/DiscardConfirmationDelegate" pc="268440249" symbol="onResponse"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="55" lineNum="119" parent="globals/DiscardConfirmationDelegate" pc="268440267" symbol="onResponse"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="56" lineNum="107" parent="globals/DiscardConfirmationDelegate" pc="268440269" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SessionDelegate.mc" id="56" lineNum="108" parent="globals/DiscardConfirmationDelegate" pc="268440271" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="57" lineNum="55" parent="globals/SummaryView" pc="268440284" symbol="&lt;globals/SummaryView/&lt;&gt;dateString&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="57" lineNum="56" parent="globals/SummaryView" pc="268440287" symbol="&lt;globals/SummaryView/&lt;&gt;dateString&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="57" lineNum="57" parent="globals/SummaryView" pc="268440326" symbol="&lt;globals/SummaryView/&lt;&gt;dateString&gt;"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="58" lineNum="12" parent="globals/SummaryView" pc="268440445" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="58" lineNum="13" parent="globals/SummaryView" pc="268440447" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="58" lineNum="14" parent="globals/SummaryView" pc="268440459" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="59" lineNum="17" parent="globals/SummaryView" pc="268440469" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="59" lineNum="18" parent="globals/SummaryView" pc="268440472" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="59" lineNum="19" parent="globals/SummaryView" pc="268440481" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="59" lineNum="21" parent="globals/SummaryView" pc="268440490" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="59" lineNum="22" parent="globals/SummaryView" pc="268440506" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="59" lineNum="25" parent="globals/SummaryView" pc="268440514" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="59" lineNum="26" parent="globals/SummaryView" pc="268440531" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="59" lineNum="30" parent="globals/SummaryView" pc="268440582" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="59" lineNum="31" parent="globals/SummaryView" pc="268440598" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="59" lineNum="35" parent="globals/SummaryView" pc="268440700" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="59" lineNum="36" parent="globals/SummaryView" pc="268440717" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="59" lineNum="41" parent="globals/SummaryView" pc="268440819" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="59" lineNum="42" parent="globals/SummaryView" pc="268440836" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="59" lineNum="45" parent="globals/SummaryView" pc="268440899" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="59" lineNum="46" parent="globals/SummaryView" pc="268440912" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="59" lineNum="47" parent="globals/SummaryView" pc="268440928" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="59" lineNum="48" parent="globals/SummaryView" pc="268440944" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/SummaryView.mc" id="59" lineNum="51" parent="globals/SummaryView" pc="268441007" symbol="onUpdate"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/PadelStatsApp.mc" id="60" lineNum="11" parent="globals/PadelStatsApp" pc="268441037" symbol="onStart"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/PadelStatsApp.mc" id="61" lineNum="18" parent="globals/PadelStatsApp" pc="268441040" symbol="getInitialView"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/PadelStatsApp.mc" id="61" lineNum="19" parent="globals/PadelStatsApp" pc="268441043" symbol="getInitialView"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/PadelStatsApp.mc" id="61" lineNum="20" parent="globals/PadelStatsApp" pc="268441109" symbol="getInitialView"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/PadelStatsApp.mc" id="61" lineNum="22" parent="globals/PadelStatsApp" pc="268441179" symbol="getInitialView"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/PadelStatsApp.mc" id="61" lineNum="24" parent="globals/PadelStatsApp" pc="268441249" symbol="getInitialView"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/PadelStatsApp.mc" id="62" lineNum="7" parent="globals/PadelStatsApp" pc="268441280" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/PadelStatsApp.mc" id="62" lineNum="8" parent="globals/PadelStatsApp" pc="268441282" symbol="initialize"/>
+        <entry filename="/Users/rafaelramos/StudioProjects/PadelStats/source/PadelStatsApp.mc" id="63" lineNum="14" parent="globals/PadelStatsApp" pc="268441295" symbol="onStop"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry field="true" id="77" symbol="game_lost"/>
+        <entry field="true" id="82" symbol="summary_title"/>
+        <entry field="true" id="78" symbol="game_won"/>
+        <entry field="true" id="74" symbol="end_title"/>
+        <entry field="true" id="73" symbol="end_set"/>
+        <entry id="45" method="true" symbol="setsLabel"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry field="true" id="75" symbol="errors_total"/>
+        <entry id="58" method="true" symbol="lostGame"/>
+        <entry field="true" id="47" symbol="&lt;globals/SessionDelegate/&lt;&gt;_view&gt;"/>
+        <entry field="true" id="72" symbol="delete_session"/>
+        <entry id="8" object="true" symbol="MainMenuDelegate"/>
+        <entry field="true" id="25" symbol="&lt;globals/SessionView/&lt;&gt;_refresh&gt;"/>
+        <entry id="90" symbol="endset"/>
+        <entry id="6" object="true" symbol="DiscardConfirmationDelegate"/>
+        <entry id="53" method="true" symbol="checkSetClose"/>
+        <entry field="true" id="64" symbol="themGames"/>
+        <entry field="true" id="46" symbol="&lt;globals/SessionDelegate/&lt;&gt;_model&gt;"/>
+        <entry id="52" method="true" symbol="buildRecord"/>
+        <entry field="true" id="86" symbol="winners_total"/>
+        <entry field="true" id="60" symbol="sessionWinners"/>
+        <entry field="true" id="84" symbol="view_sessions"/>
+        <entry field="true" id="26" symbol="&lt;globals/SessionView/&lt;&gt;_scrollY&gt;"/>
+        <entry id="8388924" module="true" symbol="Gregorian"/>
+        <entry field="true" id="62" symbol="setStartMs"/>
+        <entry id="14" object="true" symbol="SessionsListDelegate"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry id="8389108" method="true" symbol="onResponse"/>
+        <entry id="54" method="true" symbol="closeSet"/>
+        <entry field="true" id="67" symbol="&lt;globals/SummaryView/&lt;&gt;_record&gt;"/>
+        <entry field="true" id="70" symbol="AppName"/>
+        <entry field="true" id="24" symbol="&lt;globals/SessionView/&lt;&gt;_maxScroll&gt;"/>
+        <entry field="true" id="83" symbol="unforced_error"/>
+        <entry field="true" id="49" symbol="&lt;globals/EndMenuDelegate/&lt;&gt;_model&gt;"/>
+        <entry id="4" module="true" symbol="globals/Rez/Strings"/>
+        <entry id="88" symbol="lost"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry id="30" method="true" symbol="beginDrag"/>
+        <entry id="8389081" method="true" symbol="onBack"/>
+        <entry id="66" method="true" symbol="wonGame"/>
+        <entry id="34" method="true" symbol="&lt;globals/SessionView/&lt;&gt;drawHeart&gt;"/>
+        <entry field="true" id="80" symbol="no_sessions"/>
+        <entry id="2" module="true" symbol="globals/Rez"/>
+        <entry id="89" symbol="finish"/>
+        <entry id="43" method="true" symbol="dateLabel"/>
+        <entry id="8388883" method="true" symbol="discard"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry id="37" method="true" symbol="&lt;globals/SessionView/&lt;&gt;inCircle&gt;"/>
+        <entry id="68" method="true" symbol="&lt;globals/SummaryView/&lt;&gt;dateString&gt;"/>
+        <entry field="true" id="19" symbol="&lt;globals/SessionView/&lt;&gt;_dragStartScroll&gt;"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry id="8389275" method="true" symbol="getApp"/>
+        <entry field="true" id="71" symbol="delete_confirm"/>
+        <entry field="true" id="61" symbol="setErrors"/>
+        <entry field="true" id="65" symbol="usGames"/>
+        <entry field="true" id="76" symbol="finish_session"/>
+        <entry id="8389098" method="true" symbol="onTap"/>
+        <entry id="44" method="true" symbol="loadSessions"/>
+        <entry id="41" method="true" symbol="&lt;globals/SessionView/&lt;&gt;setsToString&gt;"/>
+        <entry id="8388882" method="true" symbol="save"/>
+        <entry id="42" method="true" symbol="buildMenu"/>
+        <entry field="true" id="20" symbol="&lt;globals/SessionView/&lt;&gt;_dragStartY&gt;"/>
+        <entry id="51" method="true" symbol="addWinner"/>
+        <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
+        <entry id="7" object="true" symbol="EndMenuDelegate"/>
+        <entry id="9" object="true" symbol="PadelStatsApp"/>
+        <entry field="true" id="27" symbol="&lt;globals/SessionView/&lt;&gt;_timeY&gt;"/>
+        <entry id="16" object="true" symbol="SummaryView"/>
+        <entry id="11" object="true" symbol="SessionModel"/>
+        <entry id="10" object="true" symbol="SessionDelegate"/>
+        <entry id="57" method="true" symbol="isSetOver"/>
+        <entry id="8388644" module="true" symbol="System"/>
+        <entry field="true" id="81" symbol="sets_label"/>
+        <entry field="true" id="59" symbol="sessionErrors"/>
+        <entry field="true" id="28" symbol="&lt;globals/SessionView/&lt;&gt;_winnerCircle&gt;"/>
+        <entry id="8389619" method="true" symbol="onSelect"/>
+        <entry id="8388645" module="true" symbol="Time"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry id="36" method="true" symbol="hitTest"/>
+        <entry id="35" method="true" symbol="&lt;globals/SessionView/&lt;&gt;drawScrollbar&gt;"/>
+        <entry id="33" method="true" symbol="&lt;globals/SessionView/&lt;&gt;drawCircleButton&gt;"/>
+        <entry field="true" id="79" symbol="new_session"/>
+        <entry id="13" module="true" symbol="SessionsList"/>
+        <entry id="8388718" method="true" symbol="error"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry id="39" method="true" symbol="onSensor"/>
+        <entry field="true" id="29" symbol="&lt;globals/SessionView/&lt;&gt;_wonCircle&gt;"/>
+        <entry field="true" id="69" symbol="LauncherIcon"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry id="8389123" method="true" symbol="onShow"/>
+        <entry id="8388643" module="true" symbol="Sensor"/>
+        <entry id="15" object="true" symbol="SummaryDelegate"/>
+        <entry id="31" method="true" symbol="dragTo"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry field="true" id="21" symbol="&lt;globals/SessionView/&lt;&gt;_errorCircle&gt;"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry id="40" method="true" symbol="onTick"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry field="true" id="38" symbol="model"/>
+        <entry id="8389279" method="true" symbol="onStart"/>
+        <entry field="true" id="23" symbol="&lt;globals/SessionView/&lt;&gt;_lostCircle&gt;"/>
+        <entry id="87" symbol="won"/>
+        <entry id="12" object="true" symbol="SessionView"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="8389281" method="true" symbol="onStop"/>
+        <entry id="56" method="true" symbol="elapsedSetSeconds"/>
+        <entry field="true" id="18" symbol="&lt;globals/SessionView/&lt;&gt;_closedY&gt;"/>
+        <entry field="true" id="63" symbol="setWinners"/>
+        <entry id="8389097" method="true" symbol="onKey"/>
+        <entry field="true" id="22" symbol="&lt;globals/SessionView/&lt;&gt;_hr&gt;"/>
+        <entry id="8388646" module="true" object="true" symbol="Timer"/>
+        <entry id="50" method="true" symbol="addError"/>
+        <entry id="5" module="true" symbol="globals/SessionsList"/>
+        <entry id="8389125" method="true" symbol="onHide"/>
+        <entry field="true" id="85" symbol="winner"/>
+        <entry id="8391828" method="true" symbol="onDrag"/>
+        <entry id="32" method="true" symbol="&lt;globals/SessionView/&lt;&gt;drawBpmCircle&gt;"/>
+        <entry field="true" id="55" symbol="closedSets"/>
+        <entry id="48" method="true" symbol="&lt;globals/SessionDelegate/&lt;&gt;openEndMenu&gt;"/>
+        <entry field="true" id="17" symbol="&lt;globals/SessionView/&lt;&gt;_bpmCircle&gt;"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+        <entry field="true" id="8389642" symbol="title"/>
+    </symbolTable>
+    <localVars>
+        <entry arg="true" endPc="268435751" name="item" stackId="1" startPc="268435624"/>
+        <entry endPc="268435750" name="rawId" stackId="2" startPc="268435627"/>
+        <entry endPc="268435750" name="id" stackId="3" startPc="268435627"/>
+        <entry endPc="268435750" name="sessions" stackId="4" startPc="268435627"/>
+        <entry arg="true" endPc="268435781" name="info" stackId="1" startPc="268435766"/>
+        <entry arg="true" endPc="268435827" name="x" stackId="1" startPc="268435782"/>
+        <entry arg="true" endPc="268435827" name="y" stackId="2" startPc="268435782"/>
+        <entry arg="true" endPc="268435827" name="c" stackId="3" startPc="268435782"/>
+        <entry endPc="268435827" name="dx" stackId="4" startPc="268435785"/>
+        <entry endPc="268435827" name="dy" stackId="5" startPc="268435785"/>
+        <entry arg="true" endPc="268435973" name="dc" stackId="1" startPc="268435828"/>
+        <entry arg="true" endPc="268435973" name="cx" stackId="2" startPc="268435828"/>
+        <entry arg="true" endPc="268435973" name="cy" stackId="3" startPc="268435828"/>
+        <entry arg="true" endPc="268435973" name="size" stackId="4" startPc="268435828"/>
+        <entry arg="true" endPc="268435973" name="color" stackId="5" startPc="268435828"/>
+        <entry endPc="268435972" name="r" stackId="6" startPc="268435831"/>
+        <entry arg="true" endPc="268436047" name="y" stackId="1" startPc="268435974"/>
+        <entry endPc="268436046" name="ns" stackId="2" startPc="268435977"/>
+        <entry arg="true" endPc="268436217" name="sets" stackId="1" startPc="268436112"/>
+        <entry endPc="268436217" name="str" stackId="2" startPc="268436115"/>
+        <entry endPc="268436214" name="i" stackId="3" startPc="268436138"/>
+        <entry arg="true" endPc="268436430" name="dc" stackId="1" startPc="268436325"/>
+        <entry arg="true" endPc="268436430" name="w" stackId="2" startPc="268436325"/>
+        <entry arg="true" endPc="268436430" name="h" stackId="3" startPc="268436325"/>
+        <entry endPc="268436429" name="contentH" stackId="4" startPc="268436328"/>
+        <entry endPc="268436429" name="thumbH" stackId="5" startPc="268436328"/>
+        <entry endPc="268436429" name="thumbY" stackId="6" startPc="268436328"/>
+        <entry arg="true" endPc="268436606" name="dc" stackId="1" startPc="268436431"/>
+        <entry arg="true" endPc="268436606" name="c" stackId="2" startPc="268436431"/>
+        <entry arg="true" endPc="268436606" name="borderColor" stackId="3" startPc="268436431"/>
+        <entry arg="true" endPc="268436606" name="letter" stackId="4" startPc="268436431"/>
+        <entry arg="true" endPc="268436606" name="count" stackId="5" startPc="268436431"/>
+        <entry endPc="268436605" name="cx" stackId="6" startPc="268436434"/>
+        <entry endPc="268436605" name="cy" stackId="7" startPc="268436434"/>
+        <entry endPc="268436605" name="r" stackId="8" startPc="268436434"/>
+        <entry arg="true" endPc="268436737" name="x" stackId="1" startPc="268436607"/>
+        <entry arg="true" endPc="268436737" name="y" stackId="2" startPc="268436607"/>
+        <entry endPc="268436737" name="cy" stackId="3" startPc="268436610"/>
+        <entry arg="true" endPc="268437174" name="sessionModel" stackId="1" startPc="268436738"/>
+        <entry endPc="268437173" name="s" stackId="2" startPc="268436741"/>
+        <entry endPc="268437173" name="w" stackId="3" startPc="268436741"/>
+        <entry endPc="268437173" name="h" stackId="4" startPc="268436741"/>
+        <entry endPc="268437173" name="cxLeft" stackId="5" startPc="268436741"/>
+        <entry endPc="268437173" name="cxRight" stackId="6" startPc="268436741"/>
+        <entry endPc="268437173" name="rBpm" stackId="7" startPc="268436741"/>
+        <entry endPc="268437173" name="rBtn" stackId="8" startPc="268436741"/>
+        <entry endPc="268437173" name="pad" stackId="9" startPc="268436741"/>
+        <entry endPc="268437173" name="bpmCy" stackId="10" startPc="268436741"/>
+        <entry endPc="268437173" name="statCy" stackId="11" startPc="268436741"/>
+        <entry endPc="268437173" name="gameCy" stackId="12" startPc="268436741"/>
+        <entry endPc="268437173" name="contentHeight" stackId="13" startPc="268436741"/>
+        <entry arg="true" endPc="268437198" name="y" stackId="1" startPc="268437175"/>
+        <entry arg="true" endPc="268437619" name="dc" stackId="1" startPc="268437199"/>
+        <entry endPc="268437618" name="w" stackId="2" startPc="268437202"/>
+        <entry endPc="268437618" name="h" stackId="3" startPc="268437202"/>
+        <entry endPc="268437618" name="secs" stackId="4" startPc="268437202"/>
+        <entry endPc="268437618" name="timeStr" stackId="5" startPc="268437202"/>
+        <entry arg="true" endPc="268437837" name="dc" stackId="1" startPc="268437620"/>
+        <entry arg="true" endPc="268437837" name="c" stackId="2" startPc="268437620"/>
+        <entry endPc="268437836" name="cx" stackId="3" startPc="268437623"/>
+        <entry endPc="268437836" name="cy" stackId="4" startPc="268437623"/>
+        <entry endPc="268437836" name="r" stackId="5" startPc="268437623"/>
+        <entry endPc="268437836" name="hrStr" stackId="6" startPc="268437623"/>
+        <entry arg="true" endPc="268438018" name="item" stackId="1" startPc="268437853"/>
+        <entry endPc="268437952" name="model" stackId="2" startPc="268437872"/>
+        <entry endPc="268437952" name="view" stackId="3" startPc="268437872"/>
+        <entry arg="true" endPc="268438187" name="epoch" stackId="1" startPc="268438019"/>
+        <entry endPc="268438187" name="info" stackId="2" startPc="268438030"/>
+        <entry arg="true" endPc="268438301" name="sets" stackId="1" startPc="268438188"/>
+        <entry endPc="268438301" name="str" stackId="2" startPc="268438199"/>
+        <entry endPc="268438298" name="i" stackId="3" startPc="268438222"/>
+        <entry endPc="268438576" name="menu" stackId="1" startPc="268438313"/>
+        <entry endPc="268438576" name="sessions" stackId="2" startPc="268438313"/>
+        <entry endPc="268438573" name="i" stackId="3" startPc="268438490"/>
+        <entry endPc="268438563" name="rec" stackId="4" startPc="268438490"/>
+        <entry endPc="268438631" name="sessions" stackId="1" startPc="268438588"/>
+        <entry endPc="268438961" name="menu" stackId="1" startPc="268438646"/>
+        <entry arg="true" endPc="268438995" name="view" stackId="1" startPc="268438963"/>
+        <entry arg="true" endPc="268438995" name="model" stackId="2" startPc="268438963"/>
+        <entry arg="true" endPc="268439150" name="evt" stackId="1" startPc="268438996"/>
+        <entry endPc="268439150" name="coords" stackId="2" startPc="268438999"/>
+        <entry endPc="268439150" name="action" stackId="3" startPc="268438999"/>
+        <entry arg="true" endPc="268439233" name="evt" stackId="1" startPc="268439151"/>
+        <entry endPc="268439233" name="coords" stackId="2" startPc="268439154"/>
+        <entry arg="true" endPc="268439262" name="evt" stackId="1" startPc="268439234"/>
+        <entry arg="true" endPc="268439286" name="model" stackId="1" startPc="268439263"/>
+        <entry arg="true" endPc="268439555" name="item" stackId="1" startPc="268439287"/>
+        <entry endPc="268439385" name="record" stackId="2" startPc="268439306"/>
+        <entry endPc="268439551" name="dialog" stackId="3" startPc="268439462"/>
+        <entry endPc="268439761" name="record" stackId="1" startPc="268439677"/>
+        <entry endPc="268439761" name="sessions" stackId="2" startPc="268439677"/>
+        <entry arg="true" endPc="268439951" name="a" stackId="1" startPc="268439884"/>
+        <entry arg="true" endPc="268439951" name="b" stackId="2" startPc="268439884"/>
+        <entry endPc="268439951" name="hi" stackId="3" startPc="268439887"/>
+        <entry endPc="268439951" name="lo" stackId="4" startPc="268439887"/>
+        <entry endPc="268440131" name="sets" stackId="1" startPc="268439980"/>
+        <entry endPc="268440031" name="i" stackId="2" startPc="268440004"/>
+        <entry arg="true" endPc="268440268" name="response" stackId="1" startPc="268440224"/>
+        <entry arg="true" endPc="268440444" name="epoch" stackId="1" startPc="268440284"/>
+        <entry endPc="268440444" name="info" stackId="2" startPc="268440287"/>
+        <entry arg="true" endPc="268440468" name="record" stackId="1" startPc="268440445"/>
+        <entry arg="true" endPc="268441036" name="dc" stackId="1" startPc="268440469"/>
+        <entry endPc="268441035" name="w" stackId="2" startPc="268440472"/>
+        <entry endPc="268441035" name="h" stackId="3" startPc="268440472"/>
+        <entry endPc="268441035" name="sets" stackId="4" startPc="268440472"/>
+        <entry endPc="268441035" name="y" stackId="5" startPc="268440472"/>
+        <entry endPc="268441035" name="i" stackId="6" startPc="268440944"/>
+        <entry endPc="268441279" name="menu" stackId="1" startPc="268441043"/>
+    </localVars>
+    <deviceInfo deviceVersion="3cbcff5b61d759a7585c5fa7606e74c0bd5dfa74" partNumber="006-B4426-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="delete_confirm"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="errors_total"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="new_session"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="end_title"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="view_sessions"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="finish_session"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="game_lost"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="no_sessions"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="winners_total"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="game_won"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="summary_title"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="winner"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="delete_session"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="unforced_error"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="end_set"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="sets_label"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="58" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/SessionsListDelegate" offset="206" parentId="globals" symbolId="SessionsListDelegate" type="class"/>
+        <dataEntry label="globals/Rez" offset="259" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/SessionView" offset="303" parentId="globals" symbolId="SessionView" type="class"/>
+        <dataEntry label="globals/MainMenuDelegate" offset="599" parentId="globals" symbolId="MainMenuDelegate" type="class"/>
+        <dataEntry label="globals/SessionsList" offset="652" parentId="globals" symbolId="SessionsList" type="module"/>
+        <dataEntry label="globals/SessionDelegate" offset="714" parentId="globals" symbolId="SessionDelegate" type="class"/>
+        <dataEntry label="globals/EndMenuDelegate" offset="821" parentId="globals" symbolId="EndMenuDelegate" type="class"/>
+        <dataEntry label="globals/SessionModel" offset="883" parentId="globals" symbolId="SessionModel" type="class"/>
+        <dataEntry label="globals/SummaryDelegate" offset="1089" parentId="globals" symbolId="SummaryDelegate" type="class"/>
+        <dataEntry label="globals/DiscardConfirmationDelegate" offset="1133" parentId="globals" symbolId="DiscardConfirmationDelegate" type="class"/>
+        <dataEntry label="globals/SummaryView" offset="1186" parentId="globals" symbolId="SummaryView" type="class"/>
+        <dataEntry label="globals/PadelStatsApp" offset="1257" parentId="globals" symbolId="PadelStatsApp" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="1328" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="1363" parentId="Rez" symbolId="Strings" type="module"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435471" name="&lt;init&gt;" parent="SessionsListDelegate" startPc="268435460">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435492" name="getApp" startPc="268435472">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435512" name="&lt;init&gt;" parent="Rez" startPc="268435493">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435524" name="&lt;init&gt;" parent="SessionView" startPc="268435513">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435536" name="&lt;init&gt;" parent="MainMenuDelegate" startPc="268435525">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="SessionsList">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435548" name="&lt;init&gt;" parent="SessionDelegate" startPc="268435537">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435560" name="&lt;init&gt;" parent="EndMenuDelegate" startPc="268435549">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="SessionModel">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435572" name="&lt;init&gt;" parent="SummaryDelegate" startPc="268435561">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435584" name="&lt;init&gt;" parent="DiscardConfirmationDelegate" startPc="268435573">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435596" name="&lt;init&gt;" parent="SummaryView" startPc="268435585">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435608" name="&lt;init&gt;" parent="PadelStatsApp" startPc="268435597">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435623" name="initialize" parent="SessionsListDelegate" startPc="268435609">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435751" name="onSelect" parent="SessionsListDelegate" startPc="268435624">
+            <param id="item"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435765" name="onTick" parent="SessionView" startPc="268435752">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435781" name="onSensor" parent="SessionView" startPc="268435766">
+            <param id="info"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268435827" name="&lt;globals/SessionView/&lt;&gt;inCircle&gt;" parent="SessionView" startPc="268435782">
+            <param id="x"/>
+            <param id="y"/>
+            <param id="c"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268435973" name="&lt;globals/SessionView/&lt;&gt;drawHeart&gt;" parent="SessionView" startPc="268435828">
+            <param id="dc"/>
+            <param id="cx"/>
+            <param id="cy"/>
+            <param id="size"/>
+            <param id="color"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436047" name="dragTo" parent="SessionView" startPc="268435974">
+            <param id="y"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436111" name="onHide" parent="SessionView" startPc="268436048">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268436217" name="&lt;globals/SessionView/&lt;&gt;setsToString&gt;" parent="SessionView" startPc="268436112">
+            <param id="sets"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436324" name="onShow" parent="SessionView" startPc="268436218">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268436430" name="&lt;globals/SessionView/&lt;&gt;drawScrollbar&gt;" parent="SessionView" startPc="268436325">
+            <param id="dc"/>
+            <param id="w"/>
+            <param id="h"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268436606" name="&lt;globals/SessionView/&lt;&gt;drawCircleButton&gt;" parent="SessionView" startPc="268436431">
+            <param id="dc"/>
+            <param id="c"/>
+            <param id="borderColor"/>
+            <param id="letter"/>
+            <param id="count"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436737" name="hitTest" parent="SessionView" startPc="268436607">
+            <param id="x"/>
+            <param id="y"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437174" name="initialize" parent="SessionView" startPc="268436738">
+            <param id="sessionModel"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437198" name="beginDrag" parent="SessionView" startPc="268437175">
+            <param id="y"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437619" name="onUpdate" parent="SessionView" startPc="268437199">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268437837" name="&lt;globals/SessionView/&lt;&gt;drawBpmCircle&gt;" parent="SessionView" startPc="268437620">
+            <param id="dc"/>
+            <param id="c"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437852" name="initialize" parent="MainMenuDelegate" startPc="268437838">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438018" name="onSelect" parent="MainMenuDelegate" startPc="268437853">
+            <param id="item"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438187" name="dateLabel" parent="SessionsList" startPc="268438019">
+            <param id="epoch"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438301" name="setsLabel" parent="SessionsList" startPc="268438188">
+            <param id="sets"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438576" name="buildMenu" parent="SessionsList" startPc="268438302">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438631" name="loadSessions" parent="SessionsList" startPc="268438577">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438642" name="onBack" parent="SessionDelegate" startPc="268438632">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268438962" name="&lt;globals/SessionDelegate/&lt;&gt;openEndMenu&gt;" parent="SessionDelegate" startPc="268438643">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438995" name="initialize" parent="SessionDelegate" startPc="268438963">
+            <param id="view"/>
+            <param id="model"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439150" name="onTap" parent="SessionDelegate" startPc="268438996">
+            <param id="evt"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439233" name="onDrag" parent="SessionDelegate" startPc="268439151">
+            <param id="evt"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439262" name="onKey" parent="SessionDelegate" startPc="268439234">
+            <param id="evt"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439286" name="initialize" parent="EndMenuDelegate" startPc="268439263">
+            <param id="model"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439555" name="onSelect" parent="EndMenuDelegate" startPc="268439287">
+            <param id="item"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439573" name="addError" parent="SessionModel" startPc="268439556">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439607" name="checkSetClose" parent="SessionModel" startPc="268439574">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439632" name="lostGame" parent="SessionModel" startPc="268439608">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439650" name="addWinner" parent="SessionModel" startPc="268439633">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439673" name="elapsedSetSeconds" parent="SessionModel" startPc="268439651">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439761" name="save" parent="SessionModel" startPc="268439674">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439883" name="closeSet" parent="SessionModel" startPc="268439762">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439951" name="isSetOver" parent="SessionModel" startPc="268439884">
+            <param id="a"/>
+            <param id="b"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439976" name="wonGame" parent="SessionModel" startPc="268439952">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440131" name="buildRecord" parent="SessionModel" startPc="268439977">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440208" name="initialize" parent="SessionModel" startPc="268440132">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440223" name="initialize" parent="SummaryDelegate" startPc="268440209">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440268" name="onResponse" parent="DiscardConfirmationDelegate" startPc="268440224">
+            <param id="response"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440283" name="initialize" parent="DiscardConfirmationDelegate" startPc="268440269">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268440444" name="&lt;globals/SummaryView/&lt;&gt;dateString&gt;" parent="SummaryView" startPc="268440284">
+            <param id="epoch"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440468" name="initialize" parent="SummaryView" startPc="268440445">
+            <param id="record"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441036" name="onUpdate" parent="SummaryView" startPc="268440469">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441039" name="onStart" parent="PadelStatsApp" startPc="268441037">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441279" name="getInitialView" parent="PadelStatsApp" startPc="268441040">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441294" name="initialize" parent="PadelStatsApp" startPc="268441280">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441297" name="onStop" parent="PadelStatsApp" startPc="268441295">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>
